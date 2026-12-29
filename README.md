@@ -10,7 +10,8 @@ O site é o canal digital de captação de clientes da consultoria. Seus objetiv
 
 1. **Visibilidade em mecanismos de busca** — SEO completo (metadados, dados estruturados, sitemap) para ranquear em pesquisas por galpões e terrenos na região;
 2. **Conversão via WhatsApp** — o principal canal de negócio; o site direciona o visitante para contato direto com o consultor (botão flutuante, links com mensagem pré-preenchida);
-3. **Apresentação dos serviços** — consultoria imobiliária e oportunidades de imóveis, com identidade visual própria e animações modernas.
+3. **Vitrine de anúncios** — os anúncios do perfil no OLX, com fotos, filtros e página de detalhes;
+4. **Apresentação dos serviços** — consultoria imobiliária, projeto e licença AVCB e porta-paletes.
 
 ## Stack e arquitetura
 
@@ -18,9 +19,10 @@ Site **100% estático** — sem framework JavaScript, sem etapa de build obrigat
 
 | Camada | Tecnologia |
 |---|---|
-| Marcação | HTML5 semântico (páginas independentes) |
+| Marcação | HTML5 semântico, página única (`index.html`) |
 | Estilo | Bootstrap 5.2 customizado via SCSS + CSS próprio |
-| Interações | JavaScript vanilla + AOS (scroll), Typed.js (digitação), Glide (carrossel) |
+| Conteúdo | JSON estático em `assets/data/` (anúncios e mural) |
+| Interações | JavaScript vanilla + Bootstrap (modal, carrossel), AOS (scroll) |
 | Fonte | Roboto (Google Fonts, com `preconnect` e pesos reduzidos) |
 | Analytics | Google tag (gtag.js) |
 | Deploy | cPanel via `.cpanel.yml` (cópia direta para `public_html`) |
@@ -29,12 +31,12 @@ Site **100% estático** — sem framework JavaScript, sem etapa de build obrigat
 
 ```
 ForteGalpoes/
-├── index.html              # Home (hero, sobre, serviços, formulário de contato)
-├── about-us.html           # Sobre a empresa
-├── services.html           # Detalhamento dos serviços
-├── contact-us.html         # Formulário de contato (mailto provisório)
+├── index.html              # Página única: início, anúncios, sobre, consultor, mural e contato
+├── about-us.html           # Redireciona para index.html#sobre
+├── services.html           # Redireciona para index.html#sobre
+├── contact-us.html         # Redireciona para index.html#contato
 ├── robots.txt              # Diretivas de crawling + referência ao sitemap
-├── sitemap.xml             # Mapa do site (somente as 4 páginas principais)
+├── sitemap.xml             # Mapa do site (somente a página inicial)
 ├── site.webmanifest        # Manifest PWA básico (nome, ícones, cores)
 ├── .cpanel.yml             # Pipeline de deploy (cópia para public_html)
 └── assets/
@@ -45,11 +47,23 @@ ForteGalpoes/
     │   ├── _variables.scss # Tokens: cores da marca, espaçamentos, componentes
     │   ├── _utilities.scss # Utilitários extras
     │   └── main.scss       # Entry point da compilação
+    ├── data/               # anuncios.json e mural.json (conteúdo editável)
+    ├── js/anuncios.js      # Lista, filtros, detalhes dos anúncios e mural
     ├── js/scripts.js       # Comportamentos: navbar glass, back-to-top, AOS, Typed, Glide
     ├── library/            # Bibliotecas locais (Bootstrap, AOS, Typed, Glide)
+    ├── img/anuncios/<id>/  # Fotos de cada anúncio: capa.webp, 01.webp, 02.webp...
     ├── img/, logo/, media/ # Imagens, logotipos e mídia
     └── php/                # Script do formulário de contato (e-mail)
 ```
+
+### Anúncios e mural
+
+- **`assets/data/anuncios.json`**: um item por anúncio. `id` é o código do OLX e o nome da pasta de fotos; `fotos` é a quantidade de imagens. O bloco `olx` guarda os valores originais do anúncio, para comparação, e não é exibido. Atualize `atualizadoEm` a cada revisão.
+- **`assets/data/mural.json`**: avisos, serviços, dúvidas frequentes e galeria. Os campos `anuncio` e `galeria` usam códigos de anúncios existentes.
+- Cada anúncio tem link próprio: `https://fortegalpoes.com/#anuncio-<id>`.
+- A lista principal mostra só galpões e terrenos; a seção do consultor mostra todos os anúncios, inclusive veículos e peças.
+- `destaques`, em `mural.json`, define os quatro anúncios do início.
+- Uma tarefa agendada no app do Claude confere o OLX todos os dias e atualiza estes arquivos com as ferramentas de `.claude/anuncios/`. Ela só roda com o computador ligado e o app aberto, e não publica o site.
 
 ### Páginas órfãs do template
 
@@ -79,11 +93,11 @@ npm run build      # compila main.scss → ../css/main.min.css (watch + compress
 
 ## SEO e descobribilidade
 
-Cada página principal contém:
+A página inicial contém:
 
-- `<title>` e `meta description` únicos, em pt-BR;
+- `<title>` e `meta description` em pt-BR;
 - `canonical`, Open Graph (previews no WhatsApp/Facebook/LinkedIn) e Twitter Card;
-- Dados estruturados **JSON-LD**: `RealEstateAgent` + `WebSite` na home, `BreadcrumbList`/`ContactPage` nas internas;
+- Dados estruturados **JSON-LD**: `RealEstateAgent` + `WebSite`;
 - `robots.txt` e `sitemap.xml` na raiz.
 
 Após cada deploy relevante, atualize o `<lastmod>` do `sitemap.xml`. O sitemap deve estar cadastrado no [Google Search Console](https://search.google.com/search-console) e no [Bing Webmaster Tools](https://www.bing.com/webmasters) (que alimenta também o Yahoo).
@@ -111,4 +125,4 @@ Push na branch `main` aciona o deploy do cPanel ([`.cpanel.yml`](.cpanel.yml)), 
 
 - **Consultor:** Mauricio Mac Dowell
 - **WhatsApp:** +55 (85) 98819-7244
-- **E-mail:** mamaucar@hotmail.com
+- **E-mail:** mamaucar@gmail.com

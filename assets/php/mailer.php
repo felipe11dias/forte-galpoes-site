@@ -16,7 +16,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'OPTIONS') {
     exit(0);
 }
 
-$recipient = "mamaucar@hotmail.com"; // Note: Please replace this email with your recipient's email
+$recipient = "mamaucar@gmail.com"; // Note: Please replace this email with your recipient's email
 
 $nameForm = $_POST['nameForm'];
 $emailForm = $_POST['emailForm'];

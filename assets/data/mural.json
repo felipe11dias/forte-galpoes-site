@@ -1,0 +1,67 @@
+{
+  "destaques": ["1552361552", "1484230630", "1482017871", "1483217955"],
+  "servicos": [
+    {
+      "titulo": "Projeto e licença AVCB",
+      "texto": "Fazemos o projeto do Corpo de Bombeiros, executamos a obra e entregamos a licença em mãos.",
+      "icone": "escudo",
+      "mensagem": "Olá! Vi no site o serviço de projeto e licença AVCB e gostaria de um orçamento."
+    },
+    {
+      "titulo": "Porta-paletes montados",
+      "texto": "Estruturas novas, com garantia, direto da fábrica e entregues montadas em Fortaleza.",
+      "icone": "caixas",
+      "anuncio": "1484234187",
+      "mensagem": "Olá! Vi no site os porta-paletes e gostaria de um orçamento."
+    },
+    {
+      "titulo": "Terrenos para construir",
+      "texto": "Áreas para galpões, indústrias e condomínios em Fortaleza e na região metropolitana.",
+      "icone": "mapa",
+      "filtro": "terrenos"
+    }
+  ],
+  "avisos": [
+    {
+      "etiqueta": "Em construção",
+      "titulo": "16.656 m² no Distrito Industrial de Maracanaú",
+      "texto": "30 docas elevadas e pé-direito de 12 m. Pode ser alugado pela metade.",
+      "anuncio": "1501941192"
+    },
+    {
+      "etiqueta": "Em construção",
+      "titulo": "6.000 m² na BR-116",
+      "texto": "16 docas elevadas. O galpão será adequado à sua necessidade.",
+      "anuncio": "1511801891"
+    },
+    {
+      "etiqueta": "Preço reduzido",
+      "titulo": "Dois galpões de 600 m² próximos à BR-116",
+      "texto": "O aluguel de cada um baixou de R$ 12.000 para R$ 9.000.",
+      "anuncio": "1476398408"
+    }
+  ],
+  "duvidas": [
+    {
+      "pergunta": "O valor do aluguel já inclui condomínio e IPTU?",
+      "resposta": "Depende do imóvel. Em alguns condomínios fechados o valor por m² já inclui aluguel, condomínio e IPTU. Quando é o caso, isso aparece no anúncio."
+    },
+    {
+      "pergunta": "Posso alugar só parte de um galpão?",
+      "resposta": "Em vários deles, sim. Há galpões divididos em módulos, e a metragem disponível está na descrição de cada anúncio."
+    },
+    {
+      "pergunta": "Vocês atendem fora de Fortaleza?",
+      "resposta": "Sim. Há imóveis em Maracanaú, Caucaia, Eusébio, Aquiraz e Horizonte, e também em Quixadá, Jaguaribe e Forquilha, próximo a Sobral."
+    },
+    {
+      "pergunta": "Os preços são negociáveis?",
+      "resposta": "Muitos são. Envie sua proposta pelo WhatsApp informando o código do anúncio."
+    },
+    {
+      "pergunta": "Não encontrei o que preciso. E agora?",
+      "resposta": "Conte a metragem, a região e o tipo de operação. Temos outras opções além das anunciadas, maiores e menores, em condomínio fechado ou soltas."
+    }
+  ],
+  "galeria": ["1552361552", "1482017871", "1484230630", "1497886719", "1516892102", "1483217955", "1495580178", "1528018944"]
+}
