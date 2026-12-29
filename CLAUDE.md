@@ -21,7 +21,7 @@ npx sass main.scss:../css/main.min.css --style compressed
 
 ## Deploy
 
-Push na `main` aciona o deploy do cPanel (`.cpanel.yml`), que faz `cp -R ./*` para `public_html`:
+O deploy do cPanel (`.cpanel.yml`) faz `cp -R ./*` para `public_html`. **O push na `main` do GitHub não o aciona sozinho** (verificado em 29/12/2026): é preciso, no cPanel, abrir Git Version Control → Manage → Pull or Deploy, clicar em Update from Remote e depois em Deploy HEAD Commit, ou ter um cron que faça isso.
 
 - Tudo que for commitado fora de dotfiles da raiz fica **público**, inclusive este arquivo e o README.
 - A cópia não remove nada: arquivos apagados ou renomeados no repositório continuam no servidor.
@@ -39,7 +39,7 @@ Push na `main` aciona o deploy do cPanel (`.cpanel.yml`), que faz `cp -R ./*` pa
 - Os textos vêm do OLX: insira sempre com `textContent` (helper `el()`), nunca como HTML.
 - Os ícones são `<symbol id="i-...">` no início do `index.html`.
 - Os destaques do início são os ids de `destaques` em `mural.json`; se um sair do ar, entra o galpão mais recente.
-- **Atualização diária:** uma tarefa agendada no app do Claude lê o OLX pelo navegador (o OLX responde 403 a scripts) usando `.claude/anuncios/coletar.js` e grava com `.claude/anuncios/atualizar.mjs` (`comparar`, `aplicar`, `conferir`). `estado.json` guarda a assinatura de cada anúncio lido; não edite à mão. Para mudar um anúncio, use `aplicar`, que também baixa fotos e atualiza o sitemap.
+- **Atualização diária:** uma tarefa agendada no app do Claude lê o OLX pelo navegador (o OLX responde 403 a scripts) usando `.claude/anuncios/coletar.js` e grava com `.claude/anuncios/atualizar.mjs` (`comparar`, `aplicar`, `conferir`). `estado.json` guarda a assinatura de cada anúncio lido; não edite à mão. Para mudar um anúncio, use `aplicar`, que também baixa fotos e atualiza o sitemap. A tarefa faz commit e push na `main` só desses dados, e exige a pasta na `main` e sem mudanças pendentes.
 
 **Páginas órfãs.** `blog*.html`, `pricing.html`, `terms-conditions.html` e `index-rtl.html` vêm do template original. Por decisão do projeto, não devem ser removidas; mantenha-as com `noindex, nofollow` e fora do `sitemap.xml`.
 

@@ -63,7 +63,7 @@ ForteGalpoes/
 - Cada anúncio tem link próprio: `https://fortegalpoes.com/#anuncio-<id>`.
 - A lista principal mostra só galpões e terrenos; a seção do consultor mostra todos os anúncios, inclusive veículos e peças.
 - `destaques`, em `mural.json`, define os quatro anúncios do início.
-- Uma tarefa agendada no app do Claude confere o OLX todos os dias e atualiza estes arquivos com as ferramentas de `.claude/anuncios/`. Ela só roda com o computador ligado e o app aberto, e não publica o site.
+- Uma tarefa agendada no app do Claude confere o OLX todos os dias e atualiza estes arquivos com as ferramentas de `.claude/anuncios/`. Ela só roda com o computador ligado e o app aberto, e envia as mudanças para a `main`.
 
 ### Páginas órfãs do template
 
@@ -119,7 +119,7 @@ python -m http.server 8765
 
 ## Deploy
 
-Push na branch `main` aciona o deploy do cPanel ([`.cpanel.yml`](.cpanel.yml)), que copia **todos os arquivos do repositório** para `public_html`. Atenção: qualquer arquivo commitado vai para produção.
+O push na `main` não publica sozinho. No cPanel, em Git Version Control → Manage → Pull or Deploy, clique em **Update from Remote** e depois em **Deploy HEAD Commit**. O deploy ([`.cpanel.yml`](.cpanel.yml)) copia **todos os arquivos do repositório** para `public_html`. Atenção: qualquer arquivo commitado vai para produção.
 
 ## Contato do negócio
 
