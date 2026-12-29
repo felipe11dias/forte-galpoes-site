@@ -1,4 +1,4 @@
-// Destaques, listas de anúncios, detalhes e mural da página inicial.
+// Listas de anúncios, detalhes e mural. Usado por index.html e anuncios-mauricio.html.
 // Dados: assets/data/anuncios.json e assets/data/mural.json.
 // Todo texto dos dados entra via textContent, nunca como HTML.
 (() => {
@@ -16,19 +16,20 @@
     };
 
     const $ = id => document.getElementById(id);
-    if (!$('listaDestaques')) return;
+    if (!document.querySelector('[data-lista]')) return;
 
     const elModal = $('modalAnuncio');
     const modal = new bootstrap.Modal(elModal);
-    // A lista principal só tem galpões e terrenos; a do consultor tem tudo.
+    // A lista principal (index.html) só tem galpões e terrenos; a do consultor (anuncios-mauricio.html) tem tudo.
     const LISTAS = {
-        principal: { categorias: ['galpoes', 'terrenos'], porPagina: 9, colunas: 'col-sm-6 col-lg-4' },
+        principal: { categorias: ['galpoes', 'terrenos'], porPagina: 8, colunas: 'col-sm-6 col-lg-3' },
         consultor: { categorias: Object.keys(CATEGORIAS), porPagina: 12, colunas: 'col-6 col-md-4 col-xl-3', recentes: true }
     };
     const listas = {};
     let anuncios = [];
     let atual = null;
     let abertoPorClique = false;
+    let aposFechar = null; // destino escolhido no caminho de navegação dos detalhes
     let focoAnterior = null;
 
     // ---------- utilitários ----------
@@ -103,13 +104,16 @@
 
     const cliqueSimples = e => !(e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button);
 
-    function criarLista(nome) {
+    // primeiros: ids que abrem a lista ("destaques" em mural.json)
+    function criarLista(nome, primeiros = []) {
         const { categorias, porPagina, colunas, recentes } = LISTAS[nome];
         const raiz = document.querySelector(`[data-lista="${nome}"]`);
         const parte = p => raiz.querySelector(`[data-parte="${p}"]`);
         const filtro = { busca: '', negocio: '', categoria: '', limite: porPagina };
         const itens = anuncios.filter(a => categorias.includes(a.categoria));
         if (recentes) itens.sort((a, b) => b.data.localeCompare(a.data));
+        const posicao = a => (primeiros.indexOf(a.id) + 1) || primeiros.length + 1;
+        itens.sort((a, b) => posicao(a) - posicao(b));
 
         function desenhar() {
             const termos = normalizar(filtro.busca).split(/\s+/).filter(Boolean);
@@ -132,7 +136,7 @@
                     }, 'Perguntar no WhatsApp')
                 ));
             }
-            for (const botao of parte('categorias').children) {
+            for (const botao of parte('categorias')?.children ?? []) {
                 botao.setAttribute('aria-pressed', String(botao.dataset.categoria === filtro.categoria));
             }
         }
@@ -141,48 +145,36 @@
             Object.assign(filtro, { limite: porPagina }, mudanca);
             if (parte('busca').value !== filtro.busca) parte('busca').value = filtro.busca;
             parte('negocio').value = filtro.negocio;
+            if (parte('categoria')) parte('categoria').value = filtro.categoria;
             desenhar();
         }
 
-        parte('categorias').append(...['', ...categorias].map(id => el('button', {
+        parte('categorias')?.append(...['', ...categorias].map(id => el('button', {
             type: 'button', class: 'categoria', 'data-categoria': id, onclick: () => filtrar({ categoria: id })
         }, id ? CATEGORIAS[id] : 'Todos', el('span', {}, String(itens.filter(a => !id || a.categoria === id).length)))));
         parte('busca').addEventListener('input', e => filtrar({ busca: e.target.value }));
         parte('negocio').addEventListener('change', e => filtrar({ negocio: e.target.value }));
-        raiz.querySelector('form').addEventListener('submit', e => e.preventDefault());
+        parte('categoria')?.addEventListener('change', e => filtrar({ categoria: e.target.value }));
+        raiz.querySelector('form').addEventListener('submit', e => {
+            e.preventDefault();
+            $('anuncios').scrollIntoView();
+        });
+        for (const botao of raiz.querySelectorAll('[data-busca]')) {
+            botao.addEventListener('click', () => {
+                filtrar({ busca: botao.dataset.busca, negocio: '', categoria: '' });
+                $('anuncios').scrollIntoView();
+            });
+        }
         parte('mais').addEventListener('click', () => {
             const primeiroNovo = filtro.limite;
             filtro.limite += porPagina;
             desenhar();
             parte('itens').children[primeiroNovo]?.querySelector('a').focus({ preventScroll: true });
         });
-        desenhar();
+        // ?categoria=<id>: usado pelos links dos detalhes entre as duas páginas
+        const inicial = new URLSearchParams(location.search).get('categoria');
+        filtrar({ categoria: categorias.includes(inicial) ? inicial : '' });
         return { filtrar };
-    }
-
-    // ---------- busca e destaques do início ----------
-
-    function prepararInicio() {
-        const buscar = mudanca => {
-            listas.principal.filtrar({ busca: '', negocio: '', categoria: '', ...mudanca });
-            $('anuncios').scrollIntoView();
-        };
-        $('buscaInicio').addEventListener('submit', e => {
-            e.preventDefault();
-            buscar({ busca: $('buscaTexto').value, negocio: $('buscaNegocio').value, categoria: $('buscaCategoria').value });
-        });
-        $('buscasRapidas').addEventListener('click', e => {
-            const botao = e.target.closest('button');
-            if (botao) buscar({ busca: botao.dataset.busca });
-        });
-    }
-
-    // Completa com os galpões mais recentes se algum destaque sair do ar.
-    function desenharDestaques(ids = []) {
-        const galpoes = anuncios.filter(a => a.categoria === 'galpoes' && !a.selo);
-        const escolhidos = ids.map(id => anuncios.find(a => a.id === id)).filter(Boolean);
-        $('listaDestaques').replaceChildren(...[...new Set([...escolhidos, ...galpoes])].slice(0, 4)
-            .map(a => card(a, 'col-sm-6 col-lg-3')));
     }
 
     // ---------- detalhes ----------
@@ -214,27 +206,72 @@
         return carrossel;
     }
 
+    // Fecha os detalhes e leva à lista, com a categoria escolhida ('' mostra todas)
+    function irParaLista(nome, categoria) {
+        aposFechar = () => {
+            listas[nome].filtrar({ busca: '', negocio: '', categoria });
+            $('anuncios').scrollIntoView();
+        };
+        modal.hide();
+    }
+
+    // Início / (Anúncios de Mauricio) / Categoria / Anúncio
+    function desenharTrilha(a) {
+        const naPrincipal = LISTAS.principal.categorias.includes(a.categoria) && !listas.consultor;
+        const nome = naPrincipal ? 'principal' : 'consultor';
+        const pagina = naPrincipal ? './index.html' : './anuncios-mauricio.html';
+        const passo = (texto, href, acao) => el('li', {}, el('a', {
+            href, onclick: e => { if (acao && cliqueSimples(e)) { e.preventDefault(); acao(); } }
+        }, texto));
+        const naLista = categoria => listas[nome] && (() => irParaLista(nome, categoria));
+        $('anuncioTrilha').replaceChildren(
+            passo('Início', './index.html', $('inicio') && (() => {
+                aposFechar = () => $('inicio').scrollIntoView();
+                modal.hide();
+            })),
+            ...(naPrincipal ? [] : [passo('Anúncios de Mauricio', pagina, naLista(''))]),
+            passo(CATEGORIAS[a.categoria], `${pagina}?categoria=${a.categoria}#anuncios`, naLista(a.categoria)),
+            el('li', { 'aria-current': 'page' }, a.titulo)
+        );
+    }
+
     function desenharDetalhes(a) {
-        const bloco = (titulo, ...conteudo) => el('section', { class: 'detalhe-bloco' }, el('h3', { class: 'h5 fw-bold' }, titulo), ...conteudo);
-        $('anuncioCorpo').replaceChildren(el('div', { class: 'container py-3' }, el('div', { class: 'detalhe' },
-            el('div', { class: 'detalhe-fotos' }, galeria(a)),
-            el('div', { class: 'detalhe-descricao' }, bloco('Descrição', el('p', { class: 'descricao' }, a.descricao))),
-            el('div', { class: 'detalhe-lateral' },
+        const bloco = (titulo, ...conteudo) => el('section', { class: 'detalhe-bloco' }, el('h3', { class: 'h4 fw-bold' }, titulo), ...conteudo);
+        const ficha = pares => el('dl', { class: 'ficha' }, pares.map(([nome, valor]) => el('div', {}, el('dt', {}, nome), el('dd', {}, valor))));
+        const itens = lista => el('ul', { class: 'itens' }, lista.map(i => el('li', {}, icone('check'), el('span', {}, i))));
+
+        // Sem ficha própria (carros), usa os campos do OLX: opcionais viram itens e os de sim ou não formam o histórico.
+        const campos = a.ficha ? [] : a.caracteristicas;
+        const simOuNao = campos.filter(([, valor]) => /^(Sim|Não)$/.test(valor));
+        const opcionais = campos.find(([nome]) => nome === 'Opcionais')?.[1].split(', ') ?? [];
+        const dados = a.ficha ?? campos.filter(c => c[0] !== 'Opcionais' && !simOuNao.includes(c));
+        const carro = !a.ficha && a.categoria === 'veiculos';
+        const tipo = a.imovel ? 'imóvel' : carro ? 'veículo' : 'item';
+
+        desenharTrilha(a);
+        $('anuncioCorpo').replaceChildren(el('article', { class: 'container detalhe' },
+            el('header', { class: 'detalhe-titulo' },
                 a.selo && el('span', { class: 'selo selo-estatico' }, a.selo),
-                el('h2', { class: 'h3 fw-bold', id: 'anuncioTitulo' }, a.titulo),
-                el('p', { class: 'card-info' }, icone('local'), a.local),
-                a.area && el('p', { class: 'card-info' }, icone('area'), a.area),
-                el('div', { class: 'detalhe-preco' }, precos(a), a.nota && el('p', { class: 'mb-0 mt-2' }, a.nota)),
-                el('div', { class: 'd-grid gap-2 my-4' },
-                    el('a', { class: 'btn btn-whatsapp btn-lg', href: linkWhatsapp(mensagemAnuncio(a)), target: '_blank', rel: 'noopener' }, icone('whatsapp', 'me-2'), 'Perguntar no WhatsApp'),
-                    el('a', { class: 'btn btn-outline-dark', href: a.url, target: '_blank', rel: 'noopener' }, 'Ver no OLX', icone('externo', 'ms-2'))
-                ),
-                bloco('Destaques', el('ul', { class: 'destaques' }, a.destaques.map(d => el('li', {}, icone('check'), d)))),
-                a.caracteristicas.length > 0 && bloco('Características', el('dl', { class: 'caracteristicas' },
-                    a.caracteristicas.map(([nome, valor]) => el('div', {}, el('dt', {}, nome), el('dd', {}, valor))))),
-                el('p', { class: 'small text-secondary mb-0' }, `Publicado em ${data(a.data)}. Código ${a.id}.`)
+                el('h2', { id: 'anuncioTitulo' }, a.titulo),
+                el('p', {}, icone('local'), a.local)
+            ),
+            el('div', { class: 'detalhe-fotos' }, galeria(a)),
+            el('div', { class: 'detalhe-lateral' }, el('div', { class: 'detalhe-preco' },
+                precos(a),
+                a.nota && el('p', {}, a.nota),
+                el('a', { class: 'btn btn-whatsapp btn-lg', href: linkWhatsapp(mensagemAnuncio(a)), target: '_blank', rel: 'noopener' }, icone('whatsapp', 'me-2'), 'Perguntar no WhatsApp'),
+                el('a', { class: 'btn btn-outline-dark', href: a.url, target: '_blank', rel: 'noopener' }, 'Ver no OLX', icone('externo', 'ms-2')),
+                el('p', { class: 'small text-secondary' }, `Código ${a.id}, publicado em ${data(a.data)}`)
+            )),
+            el('div', { class: 'detalhe-texto' },
+                dados.length > 0 && bloco('Características', ficha(dados)),
+                bloco(`Sobre o ${tipo}`, ...a.texto.map(t => el('p', {}, t))),
+                a.destaques.length > 0 && bloco(a.imovel ? 'O que o imóvel oferece' : carro ? 'Equipamentos' : 'O que está incluído', itens(a.destaques)),
+                opcionais.length > 0 && bloco('Opcionais', itens(opcionais)),
+                a.condicoes.length > 0 && bloco('Condições', el('ul', { class: 'condicoes' }, a.condicoes.map(c => el('li', {}, c)))),
+                simOuNao.length > 0 && bloco('Histórico e documentação', ficha(simOuNao))
             )
-        )));
+        ));
         $('anuncioCorpo').scrollTop = 0;
     }
 
@@ -261,40 +298,23 @@
         sincronizar();
     }
 
-    async function compartilhar() {
-        if (!atual) return;
-        const url = `${location.origin}${location.pathname}${PREFIXO}${atual.id}`;
-        const rotulo = $('anuncioCompartilhar').querySelector('span');
-        try {
-            if (navigator.share) {
-                await navigator.share({ title: atual.titulo, url });
-                return;
-            }
-            await navigator.clipboard.writeText(url);
-            rotulo.textContent = 'Link copiado';
-        } catch (erro) {
-            if (erro.name === 'AbortError') return;
-            rotulo.textContent = 'Não foi possível copiar';
-        }
-        setTimeout(() => { rotulo.textContent = 'Compartilhar'; }, 2500);
-    }
-
     function prepararModal() {
         elModal.addEventListener('hidden.bs.modal', () => {
             $('anuncioCorpo').replaceChildren();
             if (atual) {
                 // Fechado pelo botão ou Esc: devolve o endereço anterior.
                 atual = null;
-                if (abertoPorClique) history.back();
+                if (abertoPorClique && !aposFechar) history.back();
                 else history.replaceState(null, '', location.pathname + location.search);
                 abertoPorClique = false;
             }
             focoAnterior?.focus({ preventScroll: true });
             focoAnterior = null;
+            aposFechar?.();
+            aposFechar = null;
         });
         // Navegação rápida entre voltar e avançar durante a animação do modal
         elModal.addEventListener('shown.bs.modal', () => { if (!atual) modal.hide(); });
-        $('anuncioCompartilhar').addEventListener('click', compartilhar);
         window.addEventListener('popstate', sincronizar);
         window.addEventListener('hashchange', sincronizar);
     }
@@ -305,7 +325,7 @@
         const existe = id => anuncios.some(a => a.id === id);
         const botaoAnuncio = (id, texto) => el('button', { type: 'button', class: 'btn btn-link link-mural', onclick: () => abrir(id) }, texto, icone('seta', 'ms-2'));
 
-        $('muralAvisos').append(...mural.avisos.map(aviso => el('div', { class: 'col-md-6 col-lg-4' },
+        $('muralAvisos').append(...mural.avisos.map((aviso, i) => el('div', { class: 'col-md-6 col-lg-4', 'data-aos': 'fade-left', 'data-aos-delay': i * 100 },
             el('article', { class: 'aviso' },
                 el('span', { class: 'selo selo-estatico' }, aviso.etiqueta),
                 el('h3', { class: 'h5 fw-bold' }, aviso.titulo),
@@ -313,13 +333,13 @@
                 existe(aviso.anuncio) && botaoAnuncio(aviso.anuncio, 'Ver anúncio')
             ))));
 
-        $('muralServicos').append(...mural.servicos.map(servico => el('div', { class: 'col-md-6 col-lg-4' },
+        $('muralServicos').append(...mural.servicos.map((servico, i) => el('div', { class: 'col-md-6 col-lg-4', 'data-aos': 'fade-right', 'data-aos-delay': (2 - i) * 100 },
             el('article', { class: 'servico h-100' },
                 icone(servico.icone, 'icone-servico'),
                 el('h4', { class: 'h5 fw-bold' }, servico.titulo),
                 el('p', {}, servico.texto),
                 servico.mensagem && el('a', { class: 'link-mural', href: linkWhatsapp(servico.mensagem), target: '_blank', rel: 'noopener' }, 'Pedir orçamento', icone('seta', 'ms-2')),
-                servico.filtro && el('a', { class: 'link-mural', href: '#anuncios', onclick: () => listas.principal.filtrar({ busca: '', negocio: '', categoria: servico.filtro }) }, 'Ver terrenos', icone('seta', 'ms-2'))
+                servico.filtro && el('a', { class: 'link-mural', href: '#anuncios', onclick: () => listas.principal?.filtrar({ busca: '', negocio: '', categoria: servico.filtro }) }, 'Ver terrenos', icone('seta', 'ms-2'))
             ))));
 
         $('muralDuvidas').append(...mural.duvidas.map((duvida, i) => el('div', { class: 'accordion-item' },
@@ -352,29 +372,36 @@
             fonte = await buscarJson('./assets/data/anuncios.json');
         } catch (erro) {
             console.error(erro);
-            document.querySelector('[data-lista="principal"]').replaceChildren(el('p', { class: 'lead' }, 'Não foi possível carregar os anúncios agora. Veja todos no ',
-                el('a', { href: 'https://www.olx.com.br/perfil/mauricio-b0568ff2' }, 'perfil do OLX'), '.'));
-            document.querySelector('[data-lista="consultor"]').hidden = true;
+            for (const itens of document.querySelectorAll('[data-lista] [data-parte="itens"]')) {
+                itens.replaceChildren(el('p', { class: 'lead' }, 'Não foi possível carregar os anúncios agora. Veja todos no ',
+                    el('a', { href: 'https://www.olx.com.br/perfil/mauricio-b0568ff2' }, 'perfil do OLX'), '.'));
+            }
             return;
         }
         anuncios = fonte.anuncios.map(a => ({
             ...a,
-            indice: normalizar([a.id, a.titulo, a.local, a.area, a.nota, ...a.destaques, a.descricao, CATEGORIAS[a.categoria]].join(' '))
+            indice: normalizar([
+                a.id, a.titulo, a.local, a.area, a.nota, ...a.texto, ...a.destaques, ...a.condicoes,
+                ...(a.ficha ?? a.caracteristicas).flat(), CATEGORIAS[a.categoria]
+            ].join(' '))
         }));
         $('anunciosAtualizacao').textContent = `Atualizado em ${data(fonte.atualizadoEm)}`;
-        for (const nome of Object.keys(LISTAS)) listas[nome] = criarLista(nome);
-        prepararInicio();
+        for (const total of document.querySelectorAll('[data-total-anuncios]')) total.textContent = anuncios.length;
+        let mural = null;
+        if ($('mural')) {
+            try {
+                mural = await buscarJson('./assets/data/mural.json');
+            } catch (erro) {
+                console.error(erro);
+                $('mural').hidden = true;
+            }
+        }
+        for (const nome of Object.keys(LISTAS)) {
+            if (document.querySelector(`[data-lista="${nome}"]`)) listas[nome] = criarLista(nome, mural?.destaques);
+        }
         prepararModal();
         sincronizar();
-        try {
-            const mural = await buscarJson('./assets/data/mural.json');
-            desenharDestaques(mural.destaques);
-            desenharMural(mural);
-        } catch (erro) {
-            console.error(erro);
-            desenharDestaques();
-            $('mural').hidden = true;
-        }
+        if (mural) desenharMural(mural);
         // Os anúncios mudam a altura da página: reposiciona links como /#contato
         const alvo = !location.hash.startsWith(PREFIXO) && location.hash.length > 1 && $(location.hash.slice(1));
         if (alvo) alvo.scrollIntoView({ behavior: 'instant' });

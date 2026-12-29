@@ -51,7 +51,7 @@ async function aplicar() {
     if ([...salvar.map(a => a.id), ...remover].some(id => !/^\d{10}$/.test(id))) falhar('id inválido');
     for (const { fotosOlx, assinatura, fotosHash, ...mudanca } of salvar) {
         const atual = site.anuncios.find(a => a.id === mudanca.id);
-        const a = { precoAnterior: null, sobConsulta: false, nota: '', area: '', selo: '', destaques: [], caracteristicas: [], ...atual, ...mudanca };
+        const a = { precoAnterior: null, sobConsulta: false, nota: '', area: '', selo: '', texto: [], destaques: [], condicoes: [], caracteristicas: [], ...atual, ...mudanca };
         a.imovel = !['veiculos', 'outros'].includes(a.categoria);
         if (fotosOlx) {
             if (!fotosOlx.length || fotosOlx.some(f => !/^\d+\/\d+$/.test(f))) falhar(`fotos inválidas em ${a.id}`);
@@ -78,7 +78,7 @@ async function aplicar() {
     gravar(DADOS, site);
     gravar(ESTADO, estado, 0);
     const mapa = path.join(RAIZ, 'sitemap.xml');
-    fs.writeFileSync(mapa, fs.readFileSync(mapa, 'utf8').replace(/<lastmod>.*?<\/lastmod>/, `<lastmod>${hoje}</lastmod>`));
+    fs.writeFileSync(mapa, fs.readFileSync(mapa, 'utf8').replace(/<lastmod>.*?<\/lastmod>/g, `<lastmod>${hoje}</lastmod>`));
     conferir();
 }
 
@@ -89,6 +89,10 @@ function conferir() {
     for (const a of site.anuncios) {
         const falta = ['titulo', 'categoria', 'local', 'descricao', 'data', 'url', 'fotos', 'olx'].filter(c => !a[c]);
         if (falta.length) erros.push(`${a.id}: falta ${falta}`);
+        if (!a.texto?.length || !Array.isArray(a.destaques) || !Array.isArray(a.condicoes)) erros.push(`${a.id}: falta o texto tratado`);
+        if (!a.ficha && a.categoria !== 'veiculos') erros.push(`${a.id}: falta a ficha`);
+        const exibido = JSON.stringify([a.titulo, a.nota, a.texto, a.destaques, a.condicoes, a.ficha]);
+        if (/whats|maur[ií]cio|@|9?8819-?7244|outras op/i.test(exibido)) erros.push(`${a.id}: contato ou propaganda no texto tratado`);
         if (!ORDEM.includes(a.categoria)) erros.push(`${a.id}: categoria ${a.categoria}`);
         if (!a.aluguel && !a.venda && !a.sobConsulta) erros.push(`${a.id}: sem preço`);
         if (!/^\d{4}-\d{2}-\d{2}$/.test(a.data)) erros.push(`${a.id}: data ${a.data}`);

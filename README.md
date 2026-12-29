@@ -31,12 +31,13 @@ Site **100% estático** — sem framework JavaScript, sem etapa de build obrigat
 
 ```
 ForteGalpoes/
-├── index.html              # Página única: início, anúncios, sobre, consultor, mural e contato
+├── index.html              # Página principal: início com anúncios, sobre, consultor, mural e contato
+├── anuncios-mauricio.html  # Todos os anúncios do consultor
 ├── about-us.html           # Redireciona para index.html#sobre
 ├── services.html           # Redireciona para index.html#sobre
 ├── contact-us.html         # Redireciona para index.html#contato
 ├── robots.txt              # Diretivas de crawling + referência ao sitemap
-├── sitemap.xml             # Mapa do site (somente a página inicial)
+├── sitemap.xml             # Mapa do site (página inicial e anúncios do consultor)
 ├── site.webmanifest        # Manifest PWA básico (nome, ícones, cores)
 ├── .cpanel.yml             # Pipeline de deploy (cópia para public_html)
 └── assets/
@@ -58,11 +59,11 @@ ForteGalpoes/
 
 ### Anúncios e mural
 
-- **`assets/data/anuncios.json`**: um item por anúncio. `id` é o código do OLX e o nome da pasta de fotos; `fotos` é a quantidade de imagens. O bloco `olx` guarda os valores originais do anúncio, para comparação, e não é exibido. Atualize `atualizadoEm` a cada revisão.
+- **`assets/data/anuncios.json`**: um item por anúncio. `id` é o código do OLX e o nome da pasta de fotos; `fotos` é a quantidade de imagens. Os detalhes mostram `texto` (parágrafos), `ficha`, `destaques` e `condicoes`, tratados a partir de `descricao`, que guarda o original e não é exibida. O bloco `olx` guarda os valores originais do anúncio, para comparação, e não é exibido. Atualize `atualizadoEm` a cada revisão.
 - **`assets/data/mural.json`**: avisos, serviços, dúvidas frequentes e galeria. Os campos `anuncio` e `galeria` usam códigos de anúncios existentes.
 - Cada anúncio tem link próprio: `https://fortegalpoes.com/#anuncio-<id>`.
-- A lista principal mostra só galpões e terrenos; a seção do consultor mostra todos os anúncios, inclusive veículos e peças.
-- `destaques`, em `mural.json`, define os quatro anúncios do início.
+- A lista principal mostra só galpões e terrenos; a página do consultor (`anuncios-mauricio.html`) mostra todos os anúncios, inclusive veículos e peças.
+- `destaques`, em `mural.json`, define os anúncios que abrem a lista principal.
 - Uma tarefa agendada no app do Claude confere o OLX todos os dias e atualiza estes arquivos com as ferramentas de `.claude/anuncios/`. Ela só roda com o computador ligado e o app aberto, e envia as mudanças para a `main`.
 
 ### Páginas órfãs do template

@@ -16,9 +16,8 @@
    "local": "Cidade dos Funcionários, Fortaleza",
    "selo": "",
    "destaques": [
-    "Pé-direito de 6 m",
-    "Piso em bloquetes",
-    "Escritório e banheiros sob medida"
+    "Escritório sob medida",
+    "Banheiros sob medida"
    ],
    "caracteristicas": [
     [
@@ -41,7 +40,25 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Washington Soares - de 4793 a 7511 - lado ímpar, José de Alencar, Fortaleza, CE",
     "tamanho": "500m²"
-   }
+   },
+   "texto": [
+    "Galpão na Cidade dos Funcionários, em Fortaleza. Os banheiros e o escritório serão construídos conforme a necessidade do inquilino."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área do galpão",
+     "500 m²"
+    ],
+    [
+     "Pé-direito",
+     "6 m"
+    ],
+    [
+     "Piso",
+     "Bloquetes"
+    ]
+   ]
   },
   {
    "id": "1511028155",
@@ -57,9 +74,7 @@
    "local": "A 100 m da BR-116",
    "selo": "",
    "destaques": [
-    "Pé-direito de 12 m",
-    "Docas elevadas",
-    "Pátio pavimentado"
+    "Condomínio fechado"
    ],
    "caracteristicas": [
     [
@@ -82,7 +97,29 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Washington Soares - de 4793 a 7511 - lado ímpar, José de Alencar, Fortaleza, CE",
     "tamanho": "900m²"
-   }
+   },
+   "texto": [
+    "Galpão em condomínio fechado, a 100 metros da BR-116."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área do galpão",
+     "900 m²"
+    ],
+    [
+     "Pé-direito",
+     "12 m"
+    ],
+    [
+     "Docas",
+     "Elevadas"
+    ],
+    [
+     "Pátio",
+     "Pavimentado"
+    ]
+   ]
   },
   {
    "id": "1527094451",
@@ -98,8 +135,8 @@
    "local": "Av. Estruturante, 3100",
    "selo": "",
    "destaques": [
-    "Três unidades de 700 m²",
-    "Escritório e banheiros",
+    "Escritório",
+    "Banheiros",
     "Estacionamento frontal"
    ],
    "caracteristicas": [
@@ -123,7 +160,21 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Washington Soares - de 4793 a 7511 - lado ímpar, José de Alencar, Fortaleza, CE",
     "tamanho": "2100m²"
-   }
+   },
+   "texto": [
+    "Três galpões juntos na Av. Estruturante, com escritório, banheiros e estacionamento na frente."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área total",
+     "2.100 m²"
+    ],
+    [
+     "Unidades",
+     "3 galpões de 700 m²"
+    ]
+   ]
   },
   {
    "id": "1561463948",
@@ -139,10 +190,10 @@
    "local": "Estrada Ipiranga, Caucaia",
    "selo": "Ocupado",
    "destaques": [
-    "Mezanino de 700 m²",
-    "Pé-direito de 6,3 m",
-    "Oito escritórios e recepção",
-    "Terreno de 9.672 m²"
+    "Recepção",
+    "Banheiros",
+    "Terreno plano e murado",
+    "Pátio amplo"
    ],
    "caracteristicas": [
     [
@@ -165,7 +216,34 @@
     "categoria": "Comércio e indústria",
     "endereco": "Travessa Ipiranga I, Tabapuá, Caucaia, CE",
     "tamanho": "9672m²"
-   }
+   },
+   "texto": [
+    "Galpão com mezanino na Estrada Ipiranga, em Caucaia, em terreno todo plano e murado, com bastante pátio.",
+    "Indicado para grandes empresas, distribuidoras, construtoras e fábricas."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área do galpão",
+     "2.700 m²"
+    ],
+    [
+     "Terreno",
+     "9.672 m²"
+    ],
+    [
+     "Mezanino",
+     "700 m²"
+    ],
+    [
+     "Pé-direito",
+     "6,3 m"
+    ],
+    [
+     "Escritórios",
+     "8"
+    ]
+   ]
   },
   {
    "id": "1476340792",
@@ -181,10 +259,7 @@
    "local": "Próximo à BR-116",
    "selo": "",
    "destaques": [
-    "Condomínio fechado",
-    "Pé-direito de 12 m",
-    "Docas elevadas com plataformas",
-    "Divisível em dois módulos"
+    "Condomínio fechado"
    ],
    "caracteristicas": [
     [
@@ -203,7 +278,27 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Washington Soares - de 4793 a 7511 - lado ímpar, José de Alencar, Fortaleza, CE",
     "tamanho": "3200m²"
-   }
+   },
+   "texto": [
+    "Galpão em condomínio fechado, bem próximo à BR-116."
+   ],
+   "condicoes": [
+    "Pode ser dividido em dois módulos."
+   ],
+   "ficha": [
+    [
+     "Área do galpão",
+     "4.200 m²"
+    ],
+    [
+     "Pé-direito",
+     "12 m"
+    ],
+    [
+     "Docas",
+     "Elevadas, com plataformas"
+    ]
+   ]
   },
   {
    "id": "1476330311",
@@ -219,10 +314,13 @@
    "local": "Próximo à BR-116 e ao Quarto Anel Viário",
    "selo": "",
    "destaques": [
-    "Pé-direito de 12 m",
-    "Doca elevada",
-    "1.000 m² de escritórios e apoio",
-    "Terreno de 20.000 m²"
+    "Escritórios",
+    "Refeitório",
+    "Vestiário e banheiros",
+    "Guarita de segurança",
+    "Entrada lateral para caminhão",
+    "Terreno murado com cerca elétrica",
+    "Iluminação de LED"
    ],
    "caracteristicas": [
     [
@@ -245,7 +343,39 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Washington Soares - de 4793 a 7511 - lado ímpar, José de Alencar, Fortaleza, CE",
     "tamanho": "20000m²"
-   }
+   },
+   "texto": [
+    "Galpão bem próximo ao Quarto Anel Viário e à BR-116. Além do galpão, há 1.000 m² construídos para escritórios e apoio."
+   ],
+   "condicoes": [
+    "Áreas averbadas e documentação em dia."
+   ],
+   "ficha": [
+    [
+     "Área do galpão",
+     "4.600 m²"
+    ],
+    [
+     "Área construída total",
+     "5.600 m²"
+    ],
+    [
+     "Terreno",
+     "20.000 m²"
+    ],
+    [
+     "Pé-direito",
+     "12 m"
+    ],
+    [
+     "Docas",
+     "Elevada"
+    ],
+    [
+     "Pátio",
+     "Pavimentado"
+    ]
+   ]
   },
   {
    "id": "1476334206",
@@ -261,10 +391,12 @@
    "local": "Av. Washington Soares, próximo às 6 Bocas, Fortaleza",
    "selo": "",
    "destaques": [
-    "Pé-direito de 6 m",
-    "AVCB aprovado",
-    "Escritórios, refeitório e cozinha",
-    "Estacionamento frontal"
+    "Escritórios",
+    "Refeitório e cozinha",
+    "Banheiros",
+    "Estacionamento frontal",
+    "Caminhões circulam dentro do galpão",
+    "Iluminação de LED"
    ],
    "caracteristicas": [
     [
@@ -287,7 +419,32 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Washington Soares - de 4793 a 7511 - lado ímpar, José de Alencar, Fortaleza, CE",
     "tamanho": "5039m²"
-   }
+   },
+   "texto": [
+    "Galpão na Av. Washington Soares, próximo às 6 Bocas. Foi pintado recentemente e está pronto para uso.",
+    "Indicado para centro de distribuição, loja, fábrica, indústria ou oficina."
+   ],
+   "condicoes": [
+    "O locatário pode abrir um portão para a rua paralela, nos fundos."
+   ],
+   "ficha": [
+    [
+     "Área do galpão",
+     "5.039 m²"
+    ],
+    [
+     "Pé-direito",
+     "6 m"
+    ],
+    [
+     "Piso",
+     "Asfaltado, para caminhão pesado"
+    ],
+    [
+     "AVCB",
+     "Aprovado"
+    ]
+   ]
   },
   {
    "id": "1476346468",
@@ -303,9 +460,10 @@
    "local": "BR-116, Fortaleza",
    "selo": "",
    "destaques": [
-    "Pé-direito de 10 m",
-    "Escritórios em dois pisos com elevador",
-    "500 m² de estacionamento frontal",
+    "Escritórios em dois pisos",
+    "Elevador para pessoas com deficiência",
+    "Refeitório",
+    "Banheiros",
     "Entrada para caminhão"
    ],
    "caracteristicas": [
@@ -329,7 +487,29 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Washington Soares - de 4793 a 7511 - lado ímpar, José de Alencar, Fortaleza, CE",
     "tamanho": "3000m²"
-   }
+   },
+   "texto": [
+    "Galpão na BR-116, em Fortaleza, com escritórios no térreo e no primeiro andar."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área do galpão",
+     "2.500 m²"
+    ],
+    [
+     "Área total",
+     "3.000 m²"
+    ],
+    [
+     "Pé-direito",
+     "10 m"
+    ],
+    [
+     "Estacionamento",
+     "500 m², pavimentado"
+    ]
+   ]
   },
   {
    "id": "1476398408",
@@ -345,10 +525,8 @@
    "local": "Próximo à BR-116 e ao Quarto Anel Viário",
    "selo": "",
    "destaques": [
-    "Juntos ou separados",
-    "Piso industrial novo",
-    "Escritórios e banheiros",
-    "Terreno ao lado com 400 m²"
+    "Escritórios",
+    "Banheiros"
    ],
    "caracteristicas": [
     [
@@ -371,7 +549,32 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Washington Soares - de 4793 a 7511 - lado ímpar, José de Alencar, Fortaleza, CE",
     "tamanho": "600m²"
-   }
+   },
+   "texto": [
+    "Dois galpões próximos à BR-116 e ao Quarto Anel Viário, perto da Makro Engenharia. Os pisos industriais foram refeitos recentemente."
+   ],
+   "condicoes": [
+    "Os galpões podem ser alugados juntos ou separados.",
+    "O terreno ao lado também pode ser alugado, junto ou separado."
+   ],
+   "ficha": [
+    [
+     "Área de cada galpão",
+     "600 m²"
+    ],
+    [
+     "Unidades",
+     "2 galpões"
+    ],
+    [
+     "Terreno ao lado",
+     "400 m²"
+    ],
+    [
+     "Piso",
+     "Industrial, novo"
+    ]
+   ]
   },
   {
    "id": "1523031989",
@@ -387,10 +590,14 @@
    "local": "Pici, Fortaleza",
    "selo": "",
    "destaques": [
-    "Oficina e pintura",
+    "Galpões para oficina e pintura",
+    "Diques de lavagem",
     "Tanque de combustível com bomba",
-    "Escritórios e refeitório",
-    "Pátio pavimentado e guarita"
+    "Escritórios",
+    "Sala para motoristas",
+    "Refeitório",
+    "Banheiros",
+    "Guarita"
    ],
    "caracteristicas": [
     [
@@ -413,7 +620,22 @@
     "categoria": "Comércio e indústria",
     "endereco": "Rua Gaspar Lemos, Pici, Fortaleza, CE",
     "tamanho": "7500m²"
-   }
+   },
+   "texto": [
+    "Garagem no Pici, com galpões para oficina e pintura e diques para lavagem de ônibus ou caminhões.",
+    "Indicada para empresas de ônibus ou de caminhões e para grandes oficinas."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área total",
+     "7.500 m²"
+    ],
+    [
+     "Pátio",
+     "Pavimentado"
+    ]
+   ]
   },
   {
    "id": "1523694565",
@@ -429,10 +651,10 @@
    "local": "Distrito Industrial de Maracanaú",
    "selo": "Em construção",
    "destaques": [
-    "1.800 m² de armazenagem",
-    "Pé-direito de 12 m",
-    "13 docas com plataformas",
-    "Escritórios e copa"
+    "Condomínio fechado",
+    "Escritórios",
+    "Copa",
+    "Banheiros"
    ],
    "caracteristicas": [
     [
@@ -455,7 +677,37 @@
     "categoria": "Comércio e indústria",
     "endereco": "Rua Maria Eunice Rocha - Nicinha, Industrial, Maracanaú, CE",
     "tamanho": "2773m²"
-   }
+   },
+   "texto": [
+    "Galpão novo, em construção, em condomínio fechado no Distrito Industrial de Maracanaú. Tem estrutura moderna para armazenagem ou uso fabril."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área total",
+     "2.773 m²"
+    ],
+    [
+     "Armazenagem",
+     "1.800 m²"
+    ],
+    [
+     "Pé-direito",
+     "12 m"
+    ],
+    [
+     "Docas",
+     "13, elevadas, com plataformas"
+    ],
+    [
+     "Pátio",
+     "Pavimentado"
+    ],
+    [
+     "Entrega",
+     "Dezembro de 2026"
+    ]
+   ]
   },
   {
    "id": "1489128885",
@@ -471,9 +723,9 @@
    "local": "Quarto Anel Viário, próximo à BR-116",
    "selo": "",
    "destaques": [
-    "Pé-direito de 12 m",
-    "8 docas",
-    "Escritórios e banheiros",
+    "Condomínio fechado",
+    "Escritórios",
+    "Banheiros",
     "Segurança 24 h"
    ],
    "caracteristicas": [
@@ -493,7 +745,25 @@
     "categoria": "Comércio e indústria",
     "endereco": "Rodovia Quarto Anel Viário - lado par, Pedras, Fortaleza, CE",
     "tamanho": "1542m²"
-   }
+   },
+   "texto": [
+    "Galpão em condomínio fechado no Quarto Anel Viário, próximo à BR-116, com docas para recebimento e entrega."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área do galpão",
+     "2.820 m²"
+    ],
+    [
+     "Pé-direito",
+     "12 m"
+    ],
+    [
+     "Docas",
+     "8"
+    ]
+   ]
   },
   {
    "id": "1521385377",
@@ -509,9 +779,7 @@
    "local": "BR-222, Caucaia",
    "selo": "",
    "destaques": [
-    "Pé-direito de 12 m",
-    "Estacionamento frontal",
-    "Ideal para varejo e academia"
+    "Construção nova"
    ],
    "caracteristicas": [
     [
@@ -534,7 +802,28 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Washington Soares - de 4793 a 7511 - lado ímpar, José de Alencar, Fortaleza, CE",
     "tamanho": "2400m²"
-   }
+   },
+   "texto": [
+    "Galpões novos na BR-222, a avenida principal de Caucaia, antes do centro da cidade.",
+    "Indicados para academia, loja de varejo, farmácia ou supermercado."
+   ],
+   "condicoes": [
+    "A área pode ser escolhida entre 600 e 3.000 m²."
+   ],
+   "ficha": [
+    [
+     "Área",
+     "600 a 3.000 m²"
+    ],
+    [
+     "Pé-direito",
+     "12 m"
+    ],
+    [
+     "Estacionamento",
+     "Frontal"
+    ]
+   ]
   },
   {
    "id": "1496324041",
@@ -545,13 +834,13 @@
    "venda": null,
    "precoAnterior": null,
    "sobConsulta": false,
-   "nota": "As fotos internas são da época da restauração.",
+   "nota": "",
    "area": "700 m²",
    "local": "Próximo à BR-116",
    "selo": "",
    "destaques": [
-    "Pé-direito de 6 m",
-    "Escritório e banheiros",
+    "Escritório",
+    "Banheiros",
     "Entrada para caminhão"
    ],
    "caracteristicas": [
@@ -575,7 +864,27 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Washington Soares - de 4793 a 7511 - lado ímpar, José de Alencar, Fortaleza, CE",
     "tamanho": "700m²"
-   }
+   },
+   "texto": [
+    "Galpão bem próximo à BR-116, com entrada para caminhão."
+   ],
+   "condicoes": [
+    "As fotos internas são da época da restauração."
+   ],
+   "ficha": [
+    [
+     "Área do galpão",
+     "700 m²"
+    ],
+    [
+     "Pé-direito",
+     "6 m"
+    ],
+    [
+     "Vagas",
+     "3"
+    ]
+   ]
   },
   {
    "id": "1503639715",
@@ -591,10 +900,12 @@
    "local": "Distrito Industrial de Maracanaú",
    "selo": "",
    "destaques": [
-    "Três módulos de 4.000 m²",
-    "Pé-direito de 6 m",
-    "Docas com plataformas",
-    "Refeitório, cozinha e guarita"
+    "Escritórios",
+    "Refeitório e cozinha",
+    "Banheiros",
+    "Guarita de segurança",
+    "Caixa d'água",
+    "Terreno plano e murado"
    ],
    "caracteristicas": [
     [
@@ -617,7 +928,38 @@
     "categoria": "Comércio e indústria",
     "endereco": "Rua Maria Eunice Rocha - Nicinha, Industrial, Maracanaú, CE",
     "tamanho": "30000m²"
-   }
+   },
+   "texto": [
+    "Galpão no Distrito Industrial de Maracanaú, em terreno todo plano e murado. São três módulos com docas elevadas, e o módulo 1 tem mais uma entrada para caminhão nos fundos.",
+    "Indicado para indústrias, distribuidoras e construtoras."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área do galpão",
+     "12.000 m²"
+    ],
+    [
+     "Módulos",
+     "3, de 4.000 m² cada"
+    ],
+    [
+     "Terreno",
+     "45.000 m²"
+    ],
+    [
+     "Pé-direito",
+     "6 m"
+    ],
+    [
+     "Docas",
+     "Elevadas, com plataformas internas"
+    ],
+    [
+     "Estacionamento",
+     "Pavimentado"
+    ]
+   ]
   },
   {
    "id": "1536696318",
@@ -633,10 +975,9 @@
    "local": "Av. Paulino Rocha, Passaré, Fortaleza",
    "selo": "",
    "destaques": [
-    "Pé-direito de 7 m",
-    "Piso industrial",
-    "Pátio frontal",
-    "Escritórios e copa"
+    "Escritórios",
+    "Copa",
+    "Banheiros"
    ],
    "caracteristicas": [
     [
@@ -659,7 +1000,29 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Deputado Paulino Rocha - de 2011 ao fim - lado ímpar, Passaré, Fortaleza, CE",
     "tamanho": "1419m²"
-   }
+   },
+   "texto": [
+    "Galpão na Av. Paulino Rocha, com bons acessos asfaltados."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área do galpão",
+     "1.419 m²"
+    ],
+    [
+     "Pé-direito",
+     "7 m"
+    ],
+    [
+     "Piso",
+     "Industrial"
+    ],
+    [
+     "Pátio",
+     "Frontal"
+    ]
+   ]
   },
   {
    "id": "1554177297",
@@ -675,10 +1038,10 @@
    "local": "A 100 m da BR-116",
    "selo": "",
    "destaques": [
-    "Pé-direito de 12 m",
-    "Três docas elevadas",
+    "Condomínio fechado",
+    "Escritório",
     "Portaria 24 h",
-    "Pátio pavimentado"
+    "Acesso para carretas e bitrens"
    ],
    "caracteristicas": [
     [
@@ -701,7 +1064,29 @@
     "categoria": "Comércio e indústria",
     "endereco": "Aquiraz, CE",
     "tamanho": "1200m²"
-   }
+   },
+   "texto": [
+    "Galpão em condomínio fechado, a 100 metros da BR-116, em região liberada para todo tipo de carreta e bitrem."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área do galpão",
+     "1.200 m²"
+    ],
+    [
+     "Pé-direito",
+     "12 m"
+    ],
+    [
+     "Docas",
+     "3, elevadas"
+    ],
+    [
+     "Pátio",
+     "Pavimentado"
+    ]
+   ]
   },
   {
    "id": "1553688975",
@@ -717,10 +1102,11 @@
    "local": "Parque Santa Maria, atrás da Cequipe, Fortaleza",
    "selo": "",
    "destaques": [
-    "Pé-direito de 7 m",
-    "250 m² de escritórios mobiliados",
-    "Piso para caminhão pesado",
-    "Casa de apoio"
+    "Escritórios com móveis projetados",
+    "Copa",
+    "Banheiros sociais e para colaboradores",
+    "Casa de apoio",
+    "Entrada para carretas"
    ],
    "caracteristicas": [
     [
@@ -743,7 +1129,29 @@
     "categoria": "Comércio e indústria",
     "endereco": "Rua Honorino Maia, Parque Santa Maria, Fortaleza, CE",
     "tamanho": "1350m²"
-   }
+   },
+   "texto": [
+    "Galpão no Parque Santa Maria, atrás da Cequipe, com escritórios já equipados com móveis projetados e uma casa de apoio ao lado."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área do galpão",
+     "1.100 m²"
+    ],
+    [
+     "Escritórios",
+     "250 m²"
+    ],
+    [
+     "Pé-direito",
+     "7 m"
+    ],
+    [
+     "Piso",
+     "Suporta caminhão pesado"
+    ]
+   ]
   },
   {
    "id": "1501941192",
@@ -759,10 +1167,17 @@
    "local": "Distrito Industrial de Maracanaú",
    "selo": "Em construção",
    "destaques": [
-    "Pé-direito de 12 m",
-    "30 docas elevadas, cross-docking",
-    "AVCB, escritórios e refeitório",
-    "Pode ser alugado pela metade"
+    "AVCB",
+    "Escritórios no mezanino",
+    "Recepção",
+    "Refeitório",
+    "Vestiários e banheiros",
+    "Guarita de segurança",
+    "Estacionamento para colaboradores e visitantes",
+    "Pátio de manobra pavimentado",
+    "Poço profundo e Cagece",
+    "Instalações para câmeras e gerador",
+    "Iluminação de LED"
    ],
    "caracteristicas": [
     [
@@ -785,7 +1200,41 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Padre José Holanda do Vale - até 1300 - lado par, Luzardo Viana, Maracanaú, CE",
     "tamanho": "33765m²"
-   }
+   },
+   "texto": [
+    "Galpão único no formato cross-docking, em fase final de construção no Distrito Industrial de Maracanaú. Tem docas de recebimento e de entrega e acesso asfaltado até a porta, com tráfego permitido para carretas e bitrens.",
+    "A construção é de concreto armado e estrutura metálica, com telhas térmicas de alumínio. Indicado para indústria ou centro de distribuição."
+   ],
+   "condicoes": [
+    "É possível alugar só a metade e dividir o imóvel com outra empresa.",
+    "Documentação em ordem."
+   ],
+   "ficha": [
+    [
+     "Área construída",
+     "16.656 m²"
+    ],
+    [
+     "Área do galpão",
+     "13.000 m²"
+    ],
+    [
+     "Terreno",
+     "30.000 m²"
+    ],
+    [
+     "Pé-direito",
+     "12 m"
+    ],
+    [
+     "Docas",
+     "30, elevadas, com marquises"
+    ],
+    [
+     "Entrega",
+     "Fim de dezembro de 2026"
+    ]
+   ]
   },
   {
    "id": "1518592368",
@@ -801,8 +1250,8 @@
    "local": "Rua Barão do Rio Branco, Centro, Fortaleza",
    "selo": "",
    "destaques": [
-    "Pé-direito de 6 m",
-    "Escritórios e banheiros"
+    "Escritórios",
+    "Banheiros"
    ],
    "caracteristicas": [
     [
@@ -825,7 +1274,21 @@
     "categoria": "Comércio e indústria",
     "endereco": "Rua Barão do Rio Branco - até 1878/1879, Centro, Fortaleza, CE",
     "tamanho": "1100m²"
-   }
+   },
+   "texto": [
+    "Galpão no Centro de Fortaleza, na Rua Barão do Rio Branco."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área do galpão",
+     "1.100 m²"
+    ],
+    [
+     "Pé-direito",
+     "6 m"
+    ]
+   ]
   },
   {
    "id": "1535392260",
@@ -841,9 +1304,8 @@
    "local": "Quixadá",
    "selo": "",
    "destaques": [
-    "814 m² de galpão",
-    "Pé-direito de 6 m",
-    "Piso industrial",
+    "Escritório",
+    "Banheiros",
     "Entrada para carreta"
    ],
    "caracteristicas": [
@@ -867,7 +1329,29 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Washington Soares - de 4793 a 7511 - lado ímpar, José de Alencar, Fortaleza, CE",
     "tamanho": "900m²"
-   }
+   },
+   "texto": [
+    "Galpão todo reformado em Quixadá, com entrada para carreta."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área total",
+     "900 m²"
+    ],
+    [
+     "Área do galpão",
+     "814 m²"
+    ],
+    [
+     "Pé-direito",
+     "6 m"
+    ],
+    [
+     "Piso",
+     "Industrial"
+    ]
+   ]
   },
   {
    "id": "1552361552",
@@ -883,10 +1367,10 @@
    "local": "Quarto Anel Viário, próximo à BR-116",
    "selo": "",
    "destaques": [
-    "Pé-direito de 12 m",
-    "4 docas elevadas",
     "Escritórios no mezanino",
-    "Murado, com cerca helicoidal"
+    "Copa",
+    "Banheiros",
+    "Terreno murado, com cerca helicoidal"
    ],
    "caracteristicas": [
     [
@@ -909,7 +1393,33 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Quarto Anel Viário, Messejana, Fortaleza, CE",
     "tamanho": "5000m²"
-   }
+   },
+   "texto": [
+    "Galpão no Quarto Anel Viário, bem próximo à BR-116, com acesso para todo tipo de carreta."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área do galpão",
+     "2.535 m²"
+    ],
+    [
+     "Terreno",
+     "5.000 m²"
+    ],
+    [
+     "Pé-direito",
+     "12 m"
+    ],
+    [
+     "Docas",
+     "4, elevadas"
+    ],
+    [
+     "Pátio",
+     "Frontal, pavimentado"
+    ]
+   ]
   },
   {
    "id": "1552017764",
@@ -925,10 +1435,13 @@
    "local": "Av. Perimetral, Passaré, Fortaleza",
    "selo": "",
    "destaques": [
-    "Área total de 5.445 m²",
-    "Pé-direito de 6 m",
     "Duas entradas para caminhão",
-    "Refeitório, vestiários e guarita"
+    "Escritórios",
+    "Refeitório e cozinha",
+    "Vestiários e banheiros",
+    "Guarita de segurança",
+    "Pátio interno amplo",
+    "Estacionamento frontal"
    ],
    "caracteristicas": [
     [
@@ -951,7 +1464,26 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Washington Soares - de 4793 a 7511 - lado ímpar, José de Alencar, Fortaleza, CE",
     "tamanho": "5445m²"
-   }
+   },
+   "texto": [
+    "Galpão na Av. Perimetral, no Passaré, próximo à Chesf, com entradas para caminhão na frente e nos fundos.",
+    "Indicado para transportadoras, distribuidoras e empresas de ônibus ou de máquinas."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área do galpão",
+     "1.440 m²"
+    ],
+    [
+     "Área total",
+     "5.445 m²"
+    ],
+    [
+     "Pé-direito",
+     "6 m"
+    ]
+   ]
   },
   {
    "id": "1483217955",
@@ -968,9 +1500,10 @@
    "selo": "",
    "destaques": [
     "Condomínio fechado",
-    "Pé-direito de 12 m",
-    "Três docas com niveladoras",
-    "Segurança 24 h"
+    "Escritórios",
+    "Banheiros",
+    "Segurança 24 h",
+    "Iluminação de LED"
    ],
    "caracteristicas": [
     [
@@ -993,7 +1526,34 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Washington Soares - de 4793 a 7511 - lado ímpar, José de Alencar, Fortaleza, CE",
     "tamanho": "2160m²"
-   }
+   },
+   "texto": [
+    "Galpão em condomínio fechado em Forquilha, a poucos quilômetros de Sobral e bem próximo à BR-222. As estruturas são novas e modernas.",
+    "Indicado para centros de distribuição e transportadoras."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área do galpão",
+     "2.160 m²"
+    ],
+    [
+     "Pé-direito",
+     "12 m"
+    ],
+    [
+     "Docas",
+     "3, elevadas, com niveladoras"
+    ],
+    [
+     "Piso",
+     "Concreto polido"
+    ],
+    [
+     "Pátio",
+     "Pavimentado"
+    ]
+   ]
   },
   {
    "id": "1484230630",
@@ -1009,10 +1569,16 @@
    "local": "Catolé, km 37 da BR-116, Horizonte",
    "selo": "",
    "destaques": [
-    "Pé-direito de 12 m",
-    "10 docas elevadas",
-    "1.800 m² de área administrativa",
-    "Terreno de 47.113 m²"
+    "Recepção e sala de reuniões",
+    "Refeitório e cantina",
+    "Área de descanso e lazer",
+    "Banheiros",
+    "Guarita na portaria",
+    "Subestação de energia",
+    "Casa de bombas",
+    "Poço profundo e Cagece",
+    "Caixa d'água elevada de 30 mil litros",
+    "Duas cisternas"
    ],
    "caracteristicas": [
     [
@@ -1035,7 +1601,40 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Presidente Castelo Branco - de 6601 ao fim - lado ímpar, Distrito Industrial, Horizonte, CE",
     "tamanho": "47113m²"
-   }
+   },
+   "texto": [
+    "Galpão em ótimo estado de conservação no polo industrial de Horizonte, no distrito de Catolé, km 37 da BR-116. Fica no centro de um terreno plano, com muros de três metros, cerca elétrica e piso asfaltado, com espaço para a circulação de 30 carretas.",
+    "A área administrativa ocupa o térreo e o primeiro pavimento, com escritórios, sala de reuniões e refeitório para cerca de 50 funcionários."
+   ],
+   "condicoes": [
+    "Proposta aberta à negociação."
+   ],
+   "ficha": [
+    [
+     "Área coberta",
+     "7.000 m²"
+    ],
+    [
+     "Área administrativa",
+     "1.800 m²"
+    ],
+    [
+     "Terreno",
+     "47.113,26 m²"
+    ],
+    [
+     "Pé-direito",
+     "12 m"
+    ],
+    [
+     "Docas",
+     "10, elevadas, com plataformas"
+    ],
+    [
+     "Piso",
+     "Industrial, para 6 t"
+    ]
+   ]
   },
   {
    "id": "1516892102",
@@ -1051,9 +1650,8 @@
    "local": "Consulte a localização",
    "selo": "",
    "destaques": [
-    "Pé-direito de 12 m",
-    "16 docas elevadas, cross-docking",
-    "870 m² de escritórios",
+    "Condomínio fechado",
+    "Pátio frontal pavimentado",
     "Segurança armada 24 h"
    ],
    "caracteristicas": [
@@ -1077,7 +1675,41 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Washington Soares - de 4793 a 7511 - lado ímpar, José de Alencar, Fortaleza, CE",
     "tamanho": "6000m²"
-   }
+   },
+   "texto": [
+    "Galpão no formato cross-docking, em condomínio fechado, com estruturas modernas."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área total",
+     "6.040 m²"
+    ],
+    [
+     "Armazenagem",
+     "3.950 m²"
+    ],
+    [
+     "Escritórios e banheiros",
+     "870 m²"
+    ],
+    [
+     "Marquise",
+     "1.220 m²"
+    ],
+    [
+     "Pé-direito",
+     "12 m"
+    ],
+    [
+     "Docas",
+     "16, elevadas"
+    ],
+    [
+     "Piso",
+     "Para 6 t/m²"
+    ]
+   ]
   },
   {
    "id": "1522714939",
@@ -1093,10 +1725,10 @@
    "local": "Av. Edilson Brasil Soares, Fortaleza",
    "selo": "",
    "destaques": [
-    "Pé-direito de 8 m",
-    "AVCB",
-    "1.200 m² de estacionamento",
-    "Portas automáticas"
+    "Portas automáticas para caminhões",
+    "Banheiros feminino e masculino",
+    "Copa",
+    "Iluminação de LED"
    ],
    "caracteristicas": [
     [
@@ -1119,7 +1751,33 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Edilson Brasil Soares - até 658/659, Parque Manibura, Fortaleza, CE",
     "tamanho": "4700m²"
-   }
+   },
+   "texto": [
+    "Galpão novo na Av. Edilson Brasil Soares, com acesso para carretas. É bem arejado, com recuo nos quatro lados."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área do galpão",
+     "3.500 m²"
+    ],
+    [
+     "Pé-direito",
+     "8 m"
+    ],
+    [
+     "Piso",
+     "Industrial"
+    ],
+    [
+     "Estacionamento",
+     "1.200 m², pavimentado"
+    ],
+    [
+     "AVCB",
+     "Sim"
+    ]
+   ]
   },
   {
    "id": "1482017871",
@@ -1135,10 +1793,10 @@
    "local": "Praia de Iracema, Fortaleza",
    "selo": "",
    "destaques": [
-    "Pé-direito de 5,5 m",
-    "Piso industrial",
-    "Estacionamento frontal",
-    "A 50 m da Av. Monsenhor Tabosa"
+    "Escritórios",
+    "Banheiros",
+    "Entrada para caminhões e carros",
+    "Iluminação de LED"
    ],
    "caracteristicas": [
     [
@@ -1161,7 +1819,29 @@
     "categoria": "Comércio e indústria",
     "endereco": "Rua João Cordeiro - de 422 a 2100 - lado par, Centro, Fortaleza, CE",
     "tamanho": "1510m²"
-   }
+   },
+   "texto": [
+    "Galpão na Praia de Iracema, a 50 metros da Av. Monsenhor Tabosa, com entrada para caminhões e carros."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área do galpão",
+     "1.510 m²"
+    ],
+    [
+     "Pé-direito",
+     "5,5 m"
+    ],
+    [
+     "Piso",
+     "Industrial"
+    ],
+    [
+     "Estacionamento",
+     "Frontal"
+    ]
+   ]
   },
   {
    "id": "1550517236",
@@ -1177,10 +1857,11 @@
    "local": "Distrito Industrial de Maracanaú, após a Ceasa",
    "selo": "",
    "destaques": [
-    "Terreno plano e murado",
-    "Escritórios, copa e portaria",
+    "Escritórios",
+    "Copa",
+    "Portaria",
     "Subestações de energia",
-    "Documentação em dia"
+    "Terreno plano e murado"
    ],
    "caracteristicas": [
     [
@@ -1203,7 +1884,23 @@
     "categoria": "Comércio e indústria",
     "endereco": "Rodovia Doutor Mendel Steinbruch - de 270 a 14000 - lado par, Distrito Industrial I, Maracanaú, CE",
     "tamanho": "35000m²"
-   }
+   },
+   "texto": [
+    "Galpões e escritórios em terreno todo plano e murado, na avenida principal do Distrito Industrial de Maracanaú, logo após a Ceasa."
+   ],
+   "condicoes": [
+    "Documentação em dia."
+   ],
+   "ficha": [
+    [
+     "Área construída",
+     "6.300 m²"
+    ],
+    [
+     "Terreno",
+     "35.000 m²"
+    ]
+   ]
   },
   {
    "id": "1480205473",
@@ -1219,10 +1916,11 @@
    "local": "Estrada do Itaperi, Passaré, Fortaleza",
    "selo": "",
    "destaques": [
-    "Pé-direito de 7 m",
-    "Piso industrial",
-    "Duas frentes, duas entradas de carreta",
-    "Escritórios e cantina"
+    "Duas entradas para carretas",
+    "Escritórios",
+    "Cantina",
+    "Banheiros",
+    "Iluminação de LED"
    ],
    "caracteristicas": [
     [
@@ -1245,7 +1943,26 @@
     "categoria": "Comércio e indústria",
     "endereco": "Rua Itapeva, Bela Vista, São Paulo, SP",
     "tamanho": "900m²"
-   }
+   },
+   "texto": [
+    "Galpão seminovo no Passaré, bem ventilado, com duas frentes: Rua Itaperi, 782, e Rua Bom Jesus, 199.",
+    "Indicado para centro de distribuição, transportadora, fábrica, depósito ou loja."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área do galpão",
+     "890 m²"
+    ],
+    [
+     "Pé-direito",
+     "7 m"
+    ],
+    [
+     "Piso",
+     "Industrial"
+    ]
+   ]
   },
   {
    "id": "1480238001",
@@ -1262,9 +1979,8 @@
    "selo": "",
    "destaques": [
     "Duas frentes",
-    "Piso industrial",
-    "Estacionamento frontal",
-    "Escritório e banheiros"
+    "Escritório",
+    "Banheiros"
    ],
    "caracteristicas": [
     [
@@ -1287,7 +2003,25 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Washington Soares - de 4793 a 7511 - lado ímpar, José de Alencar, Fortaleza, CE",
     "tamanho": "1100m²"
-   }
+   },
+   "texto": [
+    "Galpão com duas frentes na Av. Aguanambi, em Fortaleza."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área do galpão",
+     "1.100 m²"
+    ],
+    [
+     "Piso",
+     "Industrial"
+    ],
+    [
+     "Estacionamento",
+     "Frontal"
+    ]
+   ]
   },
   {
    "id": "1495580178",
@@ -1303,10 +2037,9 @@
    "local": "Rua João Crispim, a uma quadra da BR-116",
    "selo": "",
    "destaques": [
-    "Pé-direito de 12 m",
-    "Nove docas com plataformas",
     "Escritórios no mezanino",
-    "Pátio pavimentado de 1.500 m²"
+    "Guarita",
+    "Banheiros"
    ],
    "caracteristicas": [
     [
@@ -1329,7 +2062,29 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Washington Soares - de 4793 a 7511 - lado ímpar, José de Alencar, Fortaleza, CE",
     "tamanho": "3500m²"
-   }
+   },
+   "texto": [
+    "Galpão na Rua João Crispim, a uma quadra da BR-116."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área do galpão",
+     "2.000 m²"
+    ],
+    [
+     "Pé-direito",
+     "12 m"
+    ],
+    [
+     "Docas",
+     "9, com plataformas"
+    ],
+    [
+     "Pátio",
+     "1.500 m², pavimentado"
+    ]
+   ]
   },
   {
    "id": "1497886719",
@@ -1345,10 +2100,8 @@
    "local": "Av. Barão de Studart, Meireles, Fortaleza",
    "selo": "",
    "destaques": [
-    "Pé-direito de 6 m",
-    "Subsolo com 100 vagas",
-    "Piso industrial",
-    "Terreno de 5.485 m²"
+    "Escritório",
+    "Entrada para caminhões e carros"
    ],
    "caracteristicas": [
     [
@@ -1371,7 +2124,33 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Barão de Studart - até 760 - lado par, Meireles, Fortaleza, CE",
     "tamanho": "5485m²"
-   }
+   },
+   "texto": [
+    "Galpão na Av. Barão de Studart, em ótimo estado de conservação e pronto para operar. Caminhões e carros entram no galpão."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área do galpão",
+     "2.040 m²"
+    ],
+    [
+     "Terreno",
+     "5.485 m²"
+    ],
+    [
+     "Pé-direito",
+     "6 m"
+    ],
+    [
+     "Piso",
+     "Industrial"
+    ],
+    [
+     "Estacionamento",
+     "Subsolo de 3.456 m², para 100 veículos"
+    ]
+   ]
   },
   {
    "id": "1489280082",
@@ -1382,15 +2161,21 @@
    "venda": 11000000,
    "precoAnterior": null,
    "sobConsulta": false,
-   "nota": "Negociável. Isenção de IPTU e incentivo fiscal do município, segundo o anunciante.",
+   "nota": "Negociável.",
    "area": "4.560 m²",
    "local": "Distrito Industrial de Jaguaribe, a 50 m da BR-116",
    "selo": "",
    "destaques": [
-    "Pé-direito de 9 m",
-    "Piso industrial em epóxi",
-    "AVCB aprovado",
-    "Terreno de 16.046 m²"
+    "Três entradas para caminhões",
+    "Escritórios",
+    "Refeitório, cozinha e copa",
+    "Vestiários e banheiros",
+    "Casa de máquinas",
+    "Caixa d'água de 70 mil litros",
+    "Poço profundo",
+    "Pátios pavimentados na frente e nos fundos",
+    "Terreno plano e murado",
+    "Iluminação de LED"
    ],
    "caracteristicas": [
     [
@@ -1413,7 +2198,40 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Washington Soares - de 4793 a 7511 - lado ímpar, José de Alencar, Fortaleza, CE",
     "tamanho": "16000m²"
-   }
+   },
+   "texto": [
+    "Galpão novo no Distrito Industrial de Jaguaribe, a 50 metros da BR-116 e quase vizinho ao posto da PRF, com asfalto na porta.",
+    "Indicado para indústria, distribuidora, supermercado ou armazenagem."
+   ],
+   "condicoes": [
+    "Segundo o anunciante, a Prefeitura de Jaguaribe concede isenção de IPTU e incentivo fiscal no local."
+   ],
+   "ficha": [
+    [
+     "Área do galpão",
+     "4.560 m²"
+    ],
+    [
+     "Escritórios e apoio",
+     "750 m²"
+    ],
+    [
+     "Terreno",
+     "16.046 m²"
+    ],
+    [
+     "Pé-direito",
+     "9 m"
+    ],
+    [
+     "Piso",
+     "Industrial em epóxi, para 6 t"
+    ],
+    [
+     "AVCB",
+     "Aprovado"
+    ]
+   ]
   },
   {
    "id": "1549105011",
@@ -1429,10 +2247,9 @@
    "local": "Quarto Anel Viário, próximo à BR-116",
    "selo": "",
    "destaques": [
-    "Pé-direito de 12 m",
-    "4 docas com plataforma",
     "Escritórios no mezanino",
-    "Pátio frontal"
+    "Banheiros",
+    "Entrada para caminhão"
    ],
    "caracteristicas": [
     [
@@ -1455,7 +2272,29 @@
     "categoria": "Comércio e indústria",
     "endereco": "Rodovia Quarto Anel Viário - lado ímpar, Ancuri, Fortaleza, CE",
     "tamanho": "5000m²"
-   }
+   },
+   "texto": [
+    "Galpão no Quarto Anel Viário, próximo à BR-116, com acesso para todo tipo de carreta."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área do galpão",
+     "2.535 m²"
+    ],
+    [
+     "Pé-direito",
+     "12 m"
+    ],
+    [
+     "Docas",
+     "4, elevadas, com plataforma"
+    ],
+    [
+     "Pátio",
+     "Frontal"
+    ]
+   ]
   },
   {
    "id": "1510614669",
@@ -1471,9 +2310,7 @@
    "local": "Quarto Anel Viário",
    "selo": "",
    "destaques": [
-    "Pé-direito de 9 m",
-    "2.200 posições de porta-paletes",
-    "Modulável em quatro partes"
+    "Pode ser dividido em módulos"
    ],
    "caracteristicas": [
     [
@@ -1496,7 +2333,25 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Washington Soares - de 4793 a 7511 - lado ímpar, José de Alencar, Fortaleza, CE",
     "tamanho": "5709m²"
-   }
+   },
+   "texto": [
+    "Galpão no Quarto Anel Viário, já equipado com porta-paletes no padrão PBR."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área do galpão",
+     "5.709 m²"
+    ],
+    [
+     "Pé-direito",
+     "9 m"
+    ],
+    [
+     "Porta-paletes",
+     "2.200 posições"
+    ]
+   ]
   },
   {
    "id": "1511801891",
@@ -1512,10 +2367,10 @@
    "local": "Próximo à BR-116, após o Quarto Anel Viário",
    "selo": "Em construção",
    "destaques": [
-    "Pé-direito de 12 m",
-    "16 docas elevadas",
-    "Piso para 6 t/m²",
-    "Adequado à sua necessidade"
+    "Escritórios",
+    "Refeitório",
+    "Banheiros",
+    "Guarita de segurança"
    ],
    "caracteristicas": [
     [
@@ -1538,7 +2393,41 @@
     "categoria": "Comércio e indústria",
     "endereco": "Rua 14 (Lot Bairro Novo), Pedras, Fortaleza, CE",
     "tamanho": "30000m²"
-   }
+   },
+   "texto": [
+    "Galpão novo, em construção, próximo à BR-116, em frente à nova fábrica da Vonixx e logo após o Quarto Anel Viário.",
+    "Indicado para indústria, empresa ou centro de distribuição."
+   ],
+   "condicoes": [
+    "O imóvel será adequado à necessidade do inquilino.",
+    "Já aceita reserva."
+   ],
+   "ficha": [
+    [
+     "Área do galpão",
+     "6.000 m²"
+    ],
+    [
+     "Pé-direito",
+     "12 m"
+    ],
+    [
+     "Docas",
+     "16, elevadas"
+    ],
+    [
+     "Piso",
+     "Para 6 t/m²"
+    ],
+    [
+     "Pátio",
+     "Pavimentado"
+    ],
+    [
+     "Entrega",
+     "Até dezembro de 2026"
+    ]
+   ]
   },
   {
    "id": "1528018944",
@@ -1554,8 +2443,7 @@
    "local": "Lagoinha, Eusébio",
    "selo": "",
    "destaques": [
-    "Plano e murado",
-    "Duas frentes, acesso asfaltado",
+    "Terreno plano e murado",
     "Casa de apoio com piscina",
     "Lago artificial"
    ],
@@ -1580,7 +2468,26 @@
     "categoria": "Terrenos, sítios e fazendas",
     "endereco": "Rua Caramuru, Lagoinha, Eusébio, CE",
     "tamanho": "37000m²"
-   }
+   },
+   "texto": [
+    "Terreno todo plano e murado no Eusébio, com casa de apoio, piscina e um lago artificial.",
+    "Indicado para condomínio fechado de apartamentos ou de casas duplex, já comuns nos arredores. Uma construtora fez um pré-projeto de apartamentos para o local, apenas como simulação."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área do terreno",
+     "36.000 m² (3,6 ha)"
+    ],
+    [
+     "Frentes",
+     "2"
+    ],
+    [
+     "Acesso",
+     "Asfaltado"
+    ]
+   ]
   },
   {
    "id": "1545831409",
@@ -1596,9 +2503,7 @@
    "local": "Av. Washington Soares, Fortaleza",
    "selo": "",
    "destaques": [
-    "Esquina",
-    "Plano",
-    "Documentado"
+    "Terreno plano"
    ],
    "caracteristicas": [
     [
@@ -1621,7 +2526,23 @@
     "categoria": "Terrenos, sítios e fazendas",
     "endereco": "Avenida Washington Soares - de 4793 a 7511 - lado ímpar, José de Alencar, Fortaleza, CE",
     "tamanho": "2408m²"
-   }
+   },
+   "texto": [
+    "Terreno plano, de esquina, na Av. Washington Soares."
+   ],
+   "condicoes": [
+    "Terreno documentado."
+   ],
+   "ficha": [
+    [
+     "Área do terreno",
+     "2.408 m²"
+    ],
+    [
+     "Posição",
+     "Esquina"
+    ]
+   ]
   },
   {
    "id": "1561982697",
@@ -1636,10 +2557,7 @@
    "area": "40.000 m²",
    "local": "Quarto Anel Viário, Fortaleza",
    "selo": "",
-   "destaques": [
-    "Ideal para galpões e indústria",
-    "Documentado"
-   ],
+   "destaques": [],
    "caracteristicas": [
     [
      "Tipo",
@@ -1661,7 +2579,19 @@
     "categoria": "Terrenos, sítios e fazendas",
     "endereco": "Rodovia Quarto Anel Viário - lado par, Pedras, Fortaleza, CE",
     "tamanho": "40000m²"
-   }
+   },
+   "texto": [
+    "Terreno no Quarto Anel Viário, indicado para a construção de galpões, empresas, centros de distribuição ou indústrias."
+   ],
+   "condicoes": [
+    "Terreno documentado."
+   ],
+   "ficha": [
+    [
+     "Área do terreno",
+     "40.000 m²"
+    ]
+   ]
   },
   {
    "id": "1537567088",
@@ -1677,9 +2607,9 @@
    "local": "Distrito Industrial de Horizonte",
    "selo": "",
    "destaques": [
-    "Planos, com parte murada",
-    "Duas frentes asfaltadas",
-    "Acesso em frente à Santana Textile"
+    "Terrenos planos",
+    "Parte já murada",
+    "Acesso asfaltado nas duas frentes"
    ],
    "caracteristicas": [
     [
@@ -1702,7 +2632,25 @@
     "categoria": "Terrenos, sítios e fazendas",
     "endereco": "Avenida Presidente Castelo Branco - de 1695 a 2799 - lado ímpar, Mal Cozinhado, Horizonte, CE",
     "tamanho": "80000m²"
-   }
+   },
+   "texto": [
+    "Quatro terrenos planos no Distrito Industrial de Horizonte, com acesso em frente à Santana Textile. Indicados para indústrias e empresas."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área de cada terreno",
+     "A partir de 19.000 m²"
+    ],
+    [
+     "Unidades",
+     "4 terrenos"
+    ],
+    [
+     "Frentes",
+     "2, asfaltadas"
+    ]
+   ]
   },
   {
    "id": "1555292092",
@@ -1718,10 +2666,11 @@
    "local": "Antônio Bezerra, Fortaleza",
    "selo": "",
    "destaques": [
-    "Plano e murado",
-    "Escritórios e almoxarifado",
-    "Entrada para caminhões",
-    "Documentação em dia"
+    "Escritórios",
+    "Almoxarifado",
+    "Banheiros",
+    "Guarita",
+    "Entrada para caminhões e carros"
    ],
    "caracteristicas": [
     [
@@ -1744,7 +2693,19 @@
     "categoria": "Terrenos, sítios e fazendas",
     "endereco": "Rua José Acioly, Antônio Bezerra, Fortaleza, CE",
     "tamanho": "2900m²"
-   }
+   },
+   "texto": [
+    "Terreno plano e murado no Antônio Bezerra, onde funcionou uma empresa de ônibus."
+   ],
+   "condicoes": [
+    "Regularizado por usucapião, com a documentação em dia e pronto para transferência."
+   ],
+   "ficha": [
+    [
+     "Área do terreno",
+     "2.900 m²"
+    ]
+   ]
   },
   {
    "id": "1486760888",
@@ -1759,12 +2720,7 @@
    "area": "29,5 ha",
    "local": "Quarto Anel Viário, Maracanaú",
    "selo": "",
-   "destaques": [
-    "Três frentes",
-    "350 m de frente para o Anel Viário",
-    "Matriculado",
-    "Entregue nivelado após a negociação"
-   ],
+   "destaques": [],
    "caracteristicas": [
     [
      "Tipo",
@@ -1782,7 +2738,28 @@
     "categoria": "Terrenos, sítios e fazendas",
     "endereco": "Avenida Washington Soares - de 4793 a 7511 - lado ímpar, José de Alencar, Fortaleza, CE",
     "tamanho": "299593000m²"
-   }
+   },
+   "texto": [
+    "Terreno no Quarto Anel Viário, em Maracanaú, indicado para galpões e indústrias."
+   ],
+   "condicoes": [
+    "O proprietário entrega o terreno nivelado após a negociação e o pagamento da entrada.",
+    "Matriculado na Prefeitura de Maracanaú."
+   ],
+   "ficha": [
+    [
+     "Área do terreno",
+     "29,5 ha"
+    ],
+    [
+     "Frentes",
+     "3"
+    ],
+    [
+     "Frente para o Anel Viário",
+     "350 m"
+    ]
+   ]
   },
   {
    "id": "1553313087",
@@ -1798,9 +2775,11 @@
    "local": "Próximo à BR-116",
    "selo": "",
    "destaques": [
-    "Galpão de 400 m²",
-    "Dique para caminhões",
-    "Refeitório e almoxarifado",
+    "Escritórios",
+    "Refeitório",
+    "Almoxarifado",
+    "Dique para lavar caminhões",
+    "Guarita de segurança",
     "Entrada para carretas"
    ],
    "caracteristicas": [
@@ -1824,7 +2803,26 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Washington Soares - de 4793 a 7511 - lado ímpar, José de Alencar, Fortaleza, CE",
     "tamanho": "7800m²"
-   }
+   },
+   "texto": [
+    "Terreno com galpão e escritórios, bem próximo à BR-116, com asfalto até a porta.",
+    "Indicado para empresas de ônibus ou de máquinas."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área do terreno",
+     "7.800 m²"
+    ],
+    [
+     "Galpão",
+     "400 m²"
+    ],
+    [
+     "Pátio",
+     "Pavimentado"
+    ]
+   ]
   },
   {
    "id": "1476311649",
@@ -1840,10 +2838,9 @@
    "local": "Icaraí, Caucaia",
    "selo": "",
    "destaques": [
-    "32 x 40 m",
-    "Duas matrículas",
     "Vista para o mar",
-    "Aceita carro como parte"
+    "Rua com paralelepípedo",
+    "Água da Cagece e luz na porta"
    ],
    "caracteristicas": [
     [
@@ -1866,7 +2863,32 @@
     "categoria": "Terrenos, sítios e fazendas",
     "endereco": "Rua Engenheiro Sandoval Sá, Icaraí, Caucaia, CE",
     "tamanho": "1280m²"
-   }
+   },
+   "texto": [
+    "Terreno de esquina no Icaraí, em local alto com vista para o mar. Fica a duas quadras da avenida principal e a três do mar, atrás do Geladão, vizinho a condomínios fechados.",
+    "No local é permitido construir torre de apartamentos de até 12 andares, casas ou pousada."
+   ],
+   "condicoes": [
+    "Aceita carro como parte do pagamento, conforme o interesse do vendedor."
+   ],
+   "ficha": [
+    [
+     "Área do terreno",
+     "1.280 m²"
+    ],
+    [
+     "Dimensões",
+     "32 x 40 m"
+    ],
+    [
+     "Posição",
+     "Esquina"
+    ],
+    [
+     "Matrículas",
+     "2"
+    ]
+   ]
   },
   {
    "id": "1499144471",
@@ -1882,9 +2904,8 @@
    "local": "Quarto Anel Viário, Ancuri, Fortaleza",
    "selo": "",
    "destaques": [
-    "Três frentes",
-    "Parcialmente murado",
-    "Matrícula em dia"
+    "Terreno plano",
+    "Boa parte murada"
    ],
    "caracteristicas": [
     [
@@ -1907,7 +2928,23 @@
     "categoria": "Terrenos, sítios e fazendas",
     "endereco": "Rodovia Quarto Anel Viário - lado ímpar, Ancuri, Fortaleza, CE",
     "tamanho": "20000m²"
-   }
+   },
+   "texto": [
+    "Terreno todo plano, com boa parte murada e a frente principal para o Quarto Anel Viário. Indicado para empresas e galpões."
+   ],
+   "condicoes": [
+    "Matrícula em dia."
+   ],
+   "ficha": [
+    [
+     "Área do terreno",
+     "20.000 m²"
+    ],
+    [
+     "Frentes",
+     "3"
+    ]
+   ]
   },
   {
    "id": "1480663616",
@@ -1923,10 +2960,10 @@
    "local": "José de Alencar, Fortaleza",
    "selo": "",
    "destaques": [
-    "Galpão de 500 m²",
-    "Dois elevadores hidráulicos",
-    "Murado, portão para carretas",
-    "A 50 m da Av. Washington Soares"
+    "Terreno plano e murado",
+    "Parte pavimentada",
+    "Portão largo para carretas e carros",
+    "Acesso asfaltado"
    ],
    "caracteristicas": [
     [
@@ -1949,7 +2986,29 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Washington Soares - de 4793 a 7511 - lado ímpar, José de Alencar, Fortaleza, CE",
     "tamanho": "2100m²"
-   }
+   },
+   "texto": [
+    "Galpão com dique e elevadores hidráulicos para lavar carros e caminhões, mais um terreno ao lado para guardar veículos e máquinas. Fica no José de Alencar, a 50 metros da Av. Washington Soares."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área total",
+     "2.100 m²"
+    ],
+    [
+     "Galpão",
+     "500 m²"
+    ],
+    [
+     "Diques",
+     "1"
+    ],
+    [
+     "Elevadores hidráulicos",
+     "2"
+    ]
+   ]
   },
   {
    "id": "1493619945",
@@ -1965,8 +3024,7 @@
    "local": "Cristo Redentor, Fortaleza",
    "selo": "",
    "destaques": [
-    "Plano e murado",
-    "Matrícula em dia"
+    "Terreno plano e murado"
    ],
    "caracteristicas": [
     [
@@ -1989,7 +3047,19 @@
     "categoria": "Terrenos, sítios e fazendas",
     "endereco": "Vila Franze, Cristo Redentor, Fortaleza, CE",
     "tamanho": "960m²"
-   }
+   },
+   "texto": [
+    "Terreno plano e murado no Cristo Redentor, em Fortaleza, indicado para qualquer tipo de construção."
+   ],
+   "condicoes": [
+    "Matrícula em dia."
+   ],
+   "ficha": [
+    [
+     "Área do terreno",
+     "960,11 m²"
+    ]
+   ]
   },
   {
    "id": "1547309214",
@@ -2005,10 +3075,8 @@
    "local": "Rua Coronel Linhares, 1741, Aldeota, Fortaleza",
    "selo": "",
    "destaques": [
-    "Terceiro andar com elevador",
-    "36,99 m² de área privativa",
-    "Recepcionista incluso",
-    "Matrícula em dia"
+    "Elevador",
+    "Recepcionista incluso"
    ],
    "caracteristicas": [
     [
@@ -2031,7 +3099,28 @@
     "categoria": "Comércio e indústria",
     "endereco": "Rua Coronel Linhares - de 761/762 a 1989/1990, Aldeota, Fortaleza, CE",
     "tamanho": "37m²"
-   }
+   },
+   "texto": [
+    "Sala exclusiva para clínica médica na Aldeota, na Rua Coronel Linhares, 1741, bem próximo ao Cartório Pergentino Maia."
+   ],
+   "condicoes": [
+    "Matrícula em dia.",
+    "Na venda, pode aceitar carro seminovo ou antigo."
+   ],
+   "ficha": [
+    [
+     "Área da sala",
+     "26 m²"
+    ],
+    [
+     "Área privativa",
+     "36,99 m²"
+    ],
+    [
+     "Andar",
+     "3º"
+    ]
+   ]
   },
   {
    "id": "1494260344",
@@ -2042,15 +3131,13 @@
    "venda": null,
    "precoAnterior": null,
    "sobConsulta": false,
-   "nota": "Dois galpões vizinhos, com 750 m², por R$ 12.000 negociáveis.",
+   "nota": "",
    "area": "480 m²",
    "local": "Jardim das Oliveiras, Fortaleza",
    "selo": "",
    "destaques": [
     "Recepção no térreo",
-    "Salas nos andares",
-    "Revestido em cerâmica",
-    "A duas quadras da Av. Rogaciano Leite"
+    "Salas nos andares superiores"
    ],
    "caracteristicas": [
     [
@@ -2069,7 +3156,28 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Washington Soares - de 4793 a 7511 - lado ímpar, José de Alencar, Fortaleza, CE",
     "tamanho": "480m²"
-   }
+   },
+   "texto": [
+    "Prédio no Jardim das Oliveiras, a duas quadras da Av. Rogaciano Leite, com recepção no térreo e salas nos andares de cima. Indicado para escritórios e consultórios."
+   ],
+   "condicoes": [
+    "O preço é só do prédio.",
+    "Os dois galpões vizinhos, com 750 m² e estacionamento interno, podem ser alugados junto ou à parte, por R$ 12.000 negociáveis."
+   ],
+   "ficha": [
+    [
+     "Área total",
+     "480 m²"
+    ],
+    [
+     "Andares",
+     "3"
+    ],
+    [
+     "Revestimento",
+     "Cerâmica"
+    ]
+   ]
   },
   {
    "id": "1494552161",
@@ -2085,9 +3193,9 @@
    "local": "Lago Jacarey, Fortaleza",
    "selo": "",
    "destaques": [
-    "Estacionamento frontal",
-    "Escritórios no térreo e mezanino",
-    "Banheiros e copa"
+    "Escritórios no térreo e no mezanino",
+    "Banheiros",
+    "Copa"
    ],
    "caracteristicas": [
     [
@@ -2110,7 +3218,25 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Washington Soares - de 4793 a 7511 - lado ímpar, José de Alencar, Fortaleza, CE",
     "tamanho": "380m²"
-   }
+   },
+   "texto": [
+    "Ponto comercial na Av. Viena Weyne, no Lago Jacarey, com escritórios no térreo e no mezanino. Indicado para loja, academia ou mercadinho."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área",
+     "380 m²"
+    ],
+    [
+     "Vagas",
+     "4"
+    ],
+    [
+     "Estacionamento",
+     "Frontal"
+    ]
+   ]
   },
   {
    "id": "1560828926",
@@ -2126,10 +3252,8 @@
    "local": "CE-040, Eusébio",
    "selo": "",
    "destaques": [
-    "Dois espaços térreos",
-    "Estacionamento rotativo",
-    "Drogasil e supermercado no local",
-    "Lojas de 28 m² disponíveis"
+    "Estacionamento amplo e rotativo",
+    "Farmácia e supermercado no local"
    ],
    "caracteristicas": [
     [
@@ -2152,7 +3276,32 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Eusébio de Queiroz - lado par, Tamatanduba, Eusébio, CE",
     "tamanho": "983m²"
-   }
+   },
+   "texto": [
+    "Dois espaços no Val Paraíso, um mall novo na CE-040, quase em frente ao Shopping Eusébio. O local já tem a farmácia Drogasil e o supermercado Super do Povo."
+   ],
+   "condicoes": [
+    "Também há lojas de 28 m² disponíveis no mall.",
+    "Já aceita reserva."
+   ],
+   "ficha": [
+    [
+     "Espaço 1",
+     "983 m²"
+    ],
+    [
+     "Espaço 2",
+     "693 m²"
+    ],
+    [
+     "Pavimento",
+     "Térreo"
+    ],
+    [
+     "Estacionamento",
+     "Rotativo"
+    ]
+   ]
   },
   {
    "id": "1542537303",
@@ -2168,10 +3317,14 @@
    "local": "Prainha, Aquiraz",
    "selo": "",
    "destaques": [
-    "25 suítes",
-    "Em funcionamento, porteira fechada",
-    "Piscina e restaurante",
-    "Vista total do mar"
+    "Vista total do mar",
+    "Piscina",
+    "Jacuzzi",
+    "Áreas de estética e relaxamento",
+    "Restaurante",
+    "Jardim amplo",
+    "Estacionamento",
+    "Acesso asfaltado"
    ],
    "caracteristicas": [
     [
@@ -2194,7 +3347,22 @@
     "categoria": "Comércio e indústria",
     "endereco": "Aquiraz, CE",
     "tamanho": "6000m²"
-   }
+   },
+   "texto": [
+    "Spa de praia de frente para o mar da Prainha, em Aquiraz, vizinho ao Japão. Está montado e em funcionamento, e é vendido de porteira fechada.",
+    "As suítes ficam em chalés e em unidades individuais, duplas, triplas e quádruplas, com TV e frigobar."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área",
+     "6.000 m²"
+    ],
+    [
+     "Suítes",
+     "25"
+    ]
+   ]
   },
   {
    "id": "1486501624",
@@ -2210,10 +3378,12 @@
    "local": "Fortaleza",
    "selo": "",
    "destaques": [
-    "Sete elevadores",
-    "Andares livres de 2.300 m²",
-    "Estacionamento para 150 carros",
-    "Terreno de 15.000 m²"
+    "Recepção",
+    "Escritórios",
+    "Refeitório em prédio anexo",
+    "Guarita de segurança",
+    "Gerador",
+    "Poço profundo e Cagece"
    ],
    "caracteristicas": [
     [
@@ -2236,7 +3406,38 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Washington Soares - de 4793 a 7511 - lado ímpar, José de Alencar, Fortaleza, CE",
     "tamanho": "21000m²"
-   }
+   },
+   "texto": [
+    "Prédio em Fortaleza com prédios anexos para refeitório e sala de máquinas, em terreno todo plano e gradeado.",
+    "Indicado para hospital, faculdade ou repartição."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área construída",
+     "21.000 m²"
+    ],
+    [
+     "Terreno",
+     "15.000 m²"
+    ],
+    [
+     "Andares",
+     "8"
+    ],
+    [
+     "Área livre por andar",
+     "2.300 m²"
+    ],
+    [
+     "Elevadores",
+     "7"
+    ],
+    [
+     "Estacionamento",
+     "150 carros, pavimentado"
+    ]
+   ]
   },
   {
    "id": "1536673452",
@@ -2252,10 +3453,10 @@
    "local": "Cambeba, Fortaleza",
    "selo": "",
    "destaques": [
-    "46 salas e auditório",
-    "Rampas de acesso",
-    "Estacionamento lateral e frontal",
-    "Ideal para faculdade ou clínica"
+    "Auditório",
+    "Recepção",
+    "Banheiros",
+    "Rampas internas de acesso"
    ],
    "caracteristicas": [
     [
@@ -2278,7 +3479,30 @@
     "categoria": "Comércio e indústria",
     "endereco": "Rua Vicente Lopes, Cambeba, Fortaleza, CE",
     "tamanho": "3900m²"
-   }
+   },
+   "texto": [
+    "Prédio no Cambeba com auditório e rampas internas de acesso. Parte do estacionamento pode virar quadra.",
+    "Indicado para faculdade, colégio, clínica ou repartição."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área construída",
+     "3.900 m²"
+    ],
+    [
+     "Andares",
+     "3"
+    ],
+    [
+     "Salas",
+     "46"
+    ],
+    [
+     "Estacionamento",
+     "Lateral e frontal"
+    ]
+   ]
   },
   {
    "id": "1459624932",
@@ -2289,15 +3513,20 @@
    "venda": 4270000,
    "precoAnterior": null,
    "sobConsulta": false,
-   "nota": "Há também a unidade 2602, com 129 m². Condições na descrição.",
+   "nota": "",
    "area": "208 m²",
    "local": "Rua Silva Jataí, Meireles, Fortaleza",
    "selo": "",
    "destaques": [
-    "Unidade 2101, 3 quartos",
-    "Entrega prevista para 2028",
-    "Próximo à Av. Beira Mar",
-    "Entrada de R$ 2.300.000 a negociar"
+    "Área de serviço",
+    "Quarto de serviço",
+    "Churrasqueira",
+    "Piscina",
+    "Academia",
+    "Salão de festas",
+    "Elevador",
+    "Portaria e segurança 24 h",
+    "Aceita animais"
    ],
    "caracteristicas": [
     [
@@ -2340,7 +3569,42 @@
     "categoria": "Apartamentos",
     "endereco": "Avenida Beira Mar - de 3500/3501 ao fim, Mucuripe, Fortaleza, CE",
     "tamanho": "208m²"
-   }
+   },
+   "texto": [
+    "Repasse de apartamento no Ed. Casa Mauá, na Rua Silva Jataí, no Meireles, bem próximo à Av. Beira Mar."
+   ],
+   "condicoes": [
+    "Entrada de R$ 2.300.000, com pagamento a negociar.",
+    "Saldo devedor de R$ 1.970.000, em 33 parcelas de R$ 44.353 e 7 balões semestrais de R$ 88.469.",
+    "Valores informados em maio de 2026.",
+    "O anúncio inclui também o repasse da unidade 2602, com 129 m². Consulte o valor."
+   ],
+   "ficha": [
+    [
+     "Unidade",
+     "2101"
+    ],
+    [
+     "Área útil",
+     "208 m²"
+    ],
+    [
+     "Quartos",
+     "3"
+    ],
+    [
+     "Banheiros",
+     "3"
+    ],
+    [
+     "Vagas",
+     "3"
+    ],
+    [
+     "Entrega",
+     "2028"
+    ]
+   ]
   },
   {
    "id": "1479364131",
@@ -2356,10 +3620,20 @@
    "local": "Condomínio Alphaville Ceará 2",
    "selo": "",
    "destaques": [
-    "5 suítes",
-    "14 vagas",
+    "Pé-direito duplo",
+    "Closets",
+    "Ar-condicionado em todos os ambientes",
+    "Gabinete",
+    "Varanda gourmet com churrasqueira",
     "Piscina com cascata e hidromassagem",
-    "24 placas solares"
+    "Deck",
+    "Dependência de empregada",
+    "Área de serviço",
+    "Aquecedor solar de água",
+    "Irrigação automatizada",
+    "Poço profundo",
+    "Projeto de interiores e de iluminação",
+    "Condomínio com segurança 24 h"
    ],
    "caracteristicas": [
     [
@@ -2402,7 +3676,34 @@
     "categoria": "Casas",
     "endereco": "Avenida Washington Soares - de 4793 a 7511 - lado ímpar, José de Alencar, Fortaleza, CE",
     "tamanho": "960m²"
-   }
+   },
+   "texto": [
+    "Casa duplex nova, de alto padrão, no Alphaville Ceará 2. É vendida com todos os móveis e eletrodomésticos.",
+    "São quatro suítes no andar de cima e uma no térreo, todas com varanda. A suíte master tem hidromassagem. As placas solares reduzem a conta de energia em cerca de 80%, segundo o anunciante."
+   ],
+   "condicoes": [],
+   "ficha": [
+    [
+     "Área construída",
+     "581 m²"
+    ],
+    [
+     "Terreno",
+     "960 m² (dois lotes)"
+    ],
+    [
+     "Suítes",
+     "5"
+    ],
+    [
+     "Vagas",
+     "10 cobertas e 4 descobertas"
+    ],
+    [
+     "Energia solar",
+     "24 placas"
+    ]
+   ]
   },
   {
    "id": "1475764451",
@@ -2418,10 +3719,17 @@
    "local": "Fortaleza",
    "selo": "",
    "destaques": [
-    "73.000 km",
-    "Automático",
-    "Capota rígida elétrica",
-    "IPVA pago"
+    "Chave de presença e partida por botão",
+    "Som Harman Kardon",
+    "Bancos elétricos de couro com memória",
+    "Faróis de xenon e de milha, com DRL",
+    "Sensor de chuva",
+    "Piloto automático",
+    "Controle de tração e de estabilidade",
+    "Freios ABS com disco nas quatro rodas",
+    "Retrovisores elétricos retráteis",
+    "Rodas aro 19 com pneus novos",
+    "Escapamento esportivo em inox com duas saídas"
    ],
    "caracteristicas": [
     [
@@ -2445,8 +3753,8 @@
      "73.000 km"
     ],
     [
-     "Potência do motor",
-     "2.0 - 2.9"
+     "Motor",
+     "2.0 turbo"
     ],
     [
      "Combustível",
@@ -2536,7 +3844,15 @@
     "categoria": "Carros, vans e utilitários",
     "endereco": "José de Alencar, Fortaleza, CE",
     "tamanho": ""
-   }
+   },
+   "texto": [
+    "BMW 430i conversível M Sport, branco pérola, com capota rígida elétrica acionada pelo controle remoto ou por botão interno. O motor é 2.0 turbo de quatro cilindros."
+   ],
+   "condicoes": [
+    "Preço negociável.",
+    "Aceita troca por carro antigo ou comum, conforme o interesse do vendedor.",
+    "Documentação em dia, com manuais de fábrica e chave reserva."
+   ]
   },
   {
    "id": "1476289222",
@@ -2552,9 +3868,8 @@
    "local": "Fortaleza",
    "selo": "",
    "destaques": [
-    "Usado, excelente estado",
-    "Com tomadas e fiação",
-    "Frete por conta do comprador"
+    "Peça original",
+    "Tomadas e fiação incluídas"
    ],
    "caracteristicas": [
     [
@@ -2577,7 +3892,23 @@
     "categoria": "Peças para carros, vans e utilitários",
     "endereco": "José de Alencar, Fortaleza, CE",
     "tamanho": ""
-   }
+   },
+   "texto": [
+    "Central multimídia original do Audi A5 2013, seminova, com as tomadas e a fiação."
+   ],
+   "condicoes": [
+    "Frete por conta do comprador."
+   ],
+   "ficha": [
+    [
+     "Condição",
+     "Usado, excelente estado"
+    ],
+    [
+     "Compatível com",
+     "Audi A5 2013"
+    ]
+   ]
   },
   {
    "id": "1476956326",
@@ -2593,10 +3924,18 @@
    "local": "Fortaleza",
    "selo": "",
    "destaques": [
-    "91.000 km",
-    "Automático",
-    "Tração integral 4x4",
-    "IPVA 2026 quitado"
+    "Câmbio automático com borboletas no volante",
+    "Partida por botão",
+    "Piloto automático",
+    "Freios ABS com disco nas quatro rodas",
+    "Sensor de chuva",
+    "Faróis de xenon e LED, com DRL",
+    "Faróis de milha e de neblina",
+    "Bancos elétricos de couro com Alcantara",
+    "Cintos dianteiros elétricos",
+    "Rodas de liga leve aro 19",
+    "Multimídia de 12 polegadas",
+    "Estepe sem uso"
    ],
    "caracteristicas": [
     [
@@ -2620,8 +3959,8 @@
      "91.000 km"
     ],
     [
-     "Potência do motor",
-     "2.0 - 2.9"
+     "Motor",
+     "2.0 turbo"
     ],
     [
      "Combustível",
@@ -2711,7 +4050,15 @@
     "categoria": "Carros, vans e utilitários",
     "endereco": "José de Alencar, Fortaleza, CE",
     "tamanho": ""
-   }
+   },
+   "texto": [
+    "Audi A5 Cabriolet com motor 2.0 turbo e tração integral 4x4. A capota elétrica abre e fecha em 15 segundos. O óleo do motor, com filtro, e o óleo de freio foram trocados recentemente."
+   ],
+   "condicoes": [
+    "Licenciado em 2026, com IPVA quitado.",
+    "Aceita troca, inclusive por carro antigo, conforme o interesse do vendedor.",
+    "Acompanha manuais e chave reserva."
+   ]
   },
   {
    "id": "1558193758",
@@ -2722,14 +4069,13 @@
    "venda": 115000,
    "precoAnterior": null,
    "sobConsulta": false,
-   "nota": "Há também um Impala 1960. Valores na descrição.",
+   "nota": "",
    "area": "",
    "local": "Fortaleza",
    "selo": "",
    "destaques": [
-    "Emplacado, documento em dia",
-    "Vendido no estado",
-    "Frete por conta do comprador"
+    "Emplacado",
+    "Documento em dia"
    ],
    "caracteristicas": [
     [
@@ -2753,7 +4099,7 @@
      "1.000 km"
     ],
     [
-     "Potência do motor",
+     "Motor",
      "2.0 - 2.9"
     ],
     [
@@ -2832,7 +4178,16 @@
     "categoria": "Carros, vans e utilitários",
     "endereco": "Dionisio Torres, Fortaleza, CE",
     "tamanho": ""
-   }
+   },
+   "texto": [
+    "Bel Air 1956, o \"rabo de peixe\", um carro raro para restauração. Está emplacado e com o documento em dia."
+   ],
+   "condicoes": [
+    "Vendido no estado em que se encontra, sem garantia.",
+    "Frete por conta do comprador. O vendedor pode indicar uma transportadora.",
+    "Recomenda-se ver o carro pessoalmente, em Fortaleza, antes de fechar negócio.",
+    "Há filmagens recentes do carro, enviadas a pedido."
+   ]
   },
   {
    "id": "1531012775",
@@ -2848,10 +4203,16 @@
    "local": "Fortaleza",
    "selo": "",
    "destaques": [
-    "75.000 km",
-    "Automático",
-    "Capota rígida elétrica",
-    "IPVA pago"
+    "Partida por botão",
+    "Som Harman Kardon",
+    "Bancos elétricos de couro",
+    "Faróis de xenon e de milha, com DRL",
+    "Piloto automático",
+    "Controle de tração e de estabilidade",
+    "Freios ABS com disco nas quatro rodas",
+    "Retrovisores elétricos retráteis",
+    "Rodas aro 19 com pneus novos",
+    "Difusor de escapamento no controle remoto"
    ],
    "caracteristicas": [
     [
@@ -2875,8 +4236,8 @@
      "75.000 km"
     ],
     [
-     "Potência do motor",
-     "2.0 - 2.9"
+     "Motor",
+     "2.0 turbo"
     ],
     [
      "Combustível",
@@ -2908,7 +4269,7 @@
     ],
     [
      "Aceita trocas",
-     "Não"
+     "Sim"
     ],
     [
      "Opcionais",
@@ -2966,7 +4327,14 @@
     "categoria": "Carros, vans e utilitários",
     "endereco": "José de Alencar, Fortaleza, CE",
     "tamanho": ""
-   }
+   },
+   "texto": [
+    "BMW 428i conversível Sport, preto perolizado, com capota rígida elétrica. O motor é 2.0 turbo de quatro cilindros."
+   ],
+   "condicoes": [
+    "Aceita troca, conforme o interesse do vendedor.",
+    "Documentação em dia, com IPVA pago, manuais de fábrica e chave reserva."
+   ]
   },
   {
    "id": "1542276036",
@@ -2982,10 +4350,7 @@
    "local": "Fortaleza",
    "selo": "",
    "destaques": [
-    "52.000 km",
-    "Manual",
-    "Ar-condicionado",
-    "Licenciamento 2026 quitado"
+    "Som com entrada para pen drive"
    ],
    "caracteristicas": [
     [
@@ -3009,7 +4374,7 @@
      "52.000 km"
     ],
     [
-     "Potência do motor",
+     "Motor",
      "1.0"
     ],
     [
@@ -3100,18 +4465,22 @@
     "categoria": "Carros, vans e utilitários",
     "endereco": "José de Alencar, Fortaleza, CE",
     "tamanho": ""
-   }
+   },
+   "texto": [
+    "Fiat Mobi Like na cor prata metálico, completo de fábrica. O óleo do motor e o filtro foram trocados em outubro, e a bateria está na garantia."
+   ],
+   "condicoes": [
+    "Licenciamento de 2026 quitado.",
+    "Pronto para transferência."
+   ]
   },
   {
    "precoAnterior": null,
    "sobConsulta": false,
-   "nota": "Frete por conta do comprador.",
+   "nota": "",
    "area": "",
    "selo": "",
-   "destaques": [
-    "Novo, na caixa",
-    "Confira a compatibilidade com o seu carro"
-   ],
+   "destaques": [],
    "caracteristicas": [
     [
      "Condição",
@@ -3136,7 +4505,24 @@
     "tamanho": ""
    },
    "imovel": false,
-   "fotos": 5
+   "fotos": 5,
+   "texto": [
+    "Ottocast Play 2 para central multimídia, novo, na caixa."
+   ],
+   "condicoes": [
+    "Confira antes se é compatível com o seu carro.",
+    "Frete por conta do comprador."
+   ],
+   "ficha": [
+    [
+     "Condição",
+     "Novo, na caixa"
+    ],
+    [
+     "Modelo",
+     "Ottocast Play 2"
+    ]
+   ]
   },
   {
    "id": "1534528068",
@@ -3152,8 +4538,7 @@
    "local": "Fortaleza",
    "selo": "",
    "destaques": [
-    "Nunca usado",
-    "Para encher pneus"
+    "Peça original"
    ],
    "caracteristicas": [
     [
@@ -3176,7 +4561,23 @@
     "categoria": "Peças para carros, vans e utilitários",
     "endereco": "José de Alencar, Fortaleza, CE",
     "tamanho": ""
-   }
+   },
+   "texto": [
+    "Compressor de ar original do Mercedes SLK, para encher pneus. Estava guardado e nunca foi usado."
+   ],
+   "condicoes": [
+    "Envio por PAC. Confirme se o frete está incluso no preço."
+   ],
+   "ficha": [
+    [
+     "Condição",
+     "Seminovo, nunca usado"
+    ],
+    [
+     "Compatível com",
+     "Mercedes SLK"
+    ]
+   ]
   },
   {
    "id": "1482860759",
@@ -3192,9 +4593,8 @@
    "local": "Fortaleza",
    "selo": "",
    "destaques": [
-    "Ano 1996/97",
-    "Com defeito, vendido no estado",
-    "Frete incluso no Brasil"
+    "Peça original",
+    "Tomadas incluídas"
    ],
    "caracteristicas": [
     [
@@ -3217,7 +4617,25 @@
     "categoria": "Peças para carros, vans e utilitários",
     "endereco": "José de Alencar, Fortaleza, CE",
     "tamanho": ""
-   }
+   },
+   "texto": [
+    "Módulo de injeção original de fábrica do Chrysler Stratus V6, com as tomadas pretas. A referência aparece nas fotos.",
+    "Segundo um mecânico consultado pelo vendedor, o módulo está com defeito, mas pode ser consertado por um especialista em eletrônica de módulos."
+   ],
+   "condicoes": [
+    "Vendido no estado em que se encontra, sem garantia.",
+    "Frete incluso para todo o Brasil."
+   ],
+   "ficha": [
+    [
+     "Condição",
+     "Usado, com defeito"
+    ],
+    [
+     "Compatível com",
+     "Chrysler Stratus V6 1996/97"
+    ]
+   ]
   },
   {
    "id": "1475759135",
@@ -3233,10 +4651,10 @@
    "local": "Fortaleza",
    "selo": "",
    "destaques": [
-    "Galpões de todas as metragens",
+    "Galpões para alugar ou comprar",
     "Terrenos para construção",
-    "Porta-paletes montados",
-    "Projeto e licença AVCB"
+    "Porta-paletes novos, entregues montados em Fortaleza",
+    "Projeto, obra e licença AVCB"
    ],
    "caracteristicas": [
     [
@@ -3259,7 +4677,14 @@
     "categoria": "Comércio e indústria",
     "endereco": "Avenida Washington Soares - de 4793 a 7511 - lado ímpar, José de Alencar, Fortaleza, CE",
     "tamanho": "1000m²"
-   }
+   },
+   "texto": [
+    "Aluguel e venda de galpões de todas as metragens, soltos ou em condomínio fechado, e de terrenos para construção."
+   ],
+   "condicoes": [
+    "Orçamento sem compromisso."
+   ],
+   "ficha": []
   },
   {
    "id": "1562038127",
@@ -3275,9 +4700,7 @@
    "local": "Fortaleza",
    "selo": "",
    "destaques": [
-    "Não funciona",
-    "Com suporte de parede",
-    "Vendida no estado"
+    "Suporte de parede incluído"
    ],
    "caracteristicas": [
     [
@@ -3304,7 +4727,28 @@
     "categoria": "TVs",
     "endereco": "José de Alencar, Fortaleza, CE",
     "tamanho": ""
-   }
+   },
+   "texto": [
+    "TV em cores antiga, dos anos 1980. Não está funcionando, porque ficou parada por vários anos."
+   ],
+   "condicoes": [
+    "Vendida no estado em que se encontra, sem garantia.",
+    "Frete por conta do comprador."
+   ],
+   "ficha": [
+    [
+     "Marca",
+     "Semp Toshiba"
+    ],
+    [
+     "Época",
+     "Anos 1980"
+    ],
+    [
+     "Condição",
+     "Não funciona"
+    ]
+   ]
   },
   {
    "id": "1484234187",
@@ -3320,9 +4764,7 @@
    "local": "Fortaleza",
    "selo": "",
    "destaques": [
-    "Novos, com garantia",
-    "Entregues montados",
-    "Orçamento sem compromisso"
+    "Entregues montados"
    ],
    "caracteristicas": [
     [
@@ -3345,7 +4787,23 @@
     "categoria": "Equipamentos Para Comércio",
     "endereco": "José de Alencar, Fortaleza, CE",
     "tamanho": ""
-   }
+   },
+   "texto": [
+    "Porta-paletes novos, de alta qualidade, para aproveitar melhor o espaço de armazenamento de comércios e indústrias."
+   ],
+   "condicoes": [
+    "Orçamento sem compromisso."
+   ],
+   "ficha": [
+    [
+     "Condição",
+     "Novos, com garantia"
+    ],
+    [
+     "Origem",
+     "Direto da fábrica"
+    ]
+   ]
   }
  ]
 }
