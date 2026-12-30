@@ -63,8 +63,38 @@
     const data = iso => iso.split('-').reverse().join('/');
     const foto = (anuncio, n) => `${FOTOS}${anuncio.id}/${String(n).padStart(2, '0')}.webp`;
     const linkWhatsapp = mensagem => WHATSAPP + encodeURIComponent(mensagem);
+    const linkAnuncio = id => `${SITE}${PREFIXO}${id}`;
     const mensagemAnuncio = a =>
-        `Olá! Vi no site o anúncio "${a.titulo}" (código ${a.id}) e gostaria de mais informações. ${SITE}${PREFIXO}${a.id}`;
+        `Olá! Vi no site o anúncio "${a.titulo}" (código ${a.id}) e gostaria de mais informações.\n${linkAnuncio(a.id)}`;
+
+    // Mensagens dos botões fixos ([data-whatsapp-contexto]) em cada seção do index.html.
+    // No início, em #anuncios e na página do consultor, vale o texto do HTML ou a busca feita.
+    const MENSAGENS = {
+        sobre: 'Olá! Li sobre a Forte Galpões no site e gostaria de saber como vocês podem me ajudar.',
+        consultor: 'Olá, Mauricio! Vi o seu perfil de consultor no site da Forte Galpões e gostaria de conversar.',
+        mural: 'Olá! Vi o mural do site da Forte Galpões e gostaria de mais informações.',
+        contato: 'Olá! Vim pela área de contato do site da Forte Galpões e gostaria de um orçamento.'
+    };
+
+    function mensagemDoContexto() {
+        const secao = Object.keys(MENSAGENS).filter(id => $(id)?.getBoundingClientRect().top <= innerHeight / 2).pop();
+        if (secao) return MENSAGENS[secao];
+        const pedido = Object.values(listas)[0]?.pedido();
+        return pedido && `Olá! Estou procurando no site da Forte Galpões: ${pedido}. Pode me ajudar?`;
+    }
+
+    // pointerdown cobre também o botão do meio; click cobre o teclado
+    function prepararWhatsapp() {
+        for (const link of document.querySelectorAll('[data-whatsapp-contexto]')) {
+            const padrao = link.href;
+            const atualizar = () => {
+                const mensagem = mensagemDoContexto();
+                link.href = mensagem ? linkWhatsapp(mensagem) : padrao;
+            };
+            link.addEventListener('pointerdown', atualizar);
+            link.addEventListener('click', atualizar);
+        }
+    }
 
     function precos(a) {
         if (a.sobConsulta) return [el('span', { class: 'preco-valor' }, 'Sob consulta')];
@@ -115,6 +145,13 @@
         const posicao = a => (primeiros.indexOf(a.id) + 1) || primeiros.length + 1;
         itens.sort((a, b) => posicao(a) - posicao(b));
 
+        // Filtros em uso, para as mensagens de WhatsApp. Ex.: galpões, para alugar, "Passaré"
+        const pedido = () => [
+            filtro.categoria && CATEGORIAS[filtro.categoria].toLowerCase(),
+            { aluguel: 'para alugar', venda: 'para comprar' }[filtro.negocio],
+            filtro.busca.trim() && `"${filtro.busca.trim()}"`
+        ].filter(Boolean).join(', ');
+
         function desenhar() {
             const termos = normalizar(filtro.busca).split(/\s+/).filter(Boolean);
             const encontrados = itens.filter(a =>
@@ -132,7 +169,7 @@
                     el('p', { class: 'lead' }, 'Temos outras opções além das publicadas.'),
                     el('a', {
                         class: 'btn btn-primary', target: '_blank', rel: 'noopener',
-                        href: linkWhatsapp('Olá! Não encontrei no site o que procuro. Pode me ajudar?')
+                        href: linkWhatsapp(`Olá! Procurei no site da Forte Galpões e não encontrei: ${pedido()}. Pode me ajudar?`)
                     }, 'Perguntar no WhatsApp')
                 ));
             }
@@ -174,7 +211,7 @@
         // ?categoria=<id>: usado pelos links dos detalhes entre as duas páginas
         const inicial = new URLSearchParams(location.search).get('categoria');
         filtrar({ categoria: categorias.includes(inicial) ? inicial : '' });
-        return { filtrar };
+        return { filtrar, pedido };
     }
 
     // ---------- detalhes ----------
@@ -338,7 +375,7 @@
                 icone(servico.icone, 'icone-servico'),
                 el('h4', { class: 'h5 fw-bold' }, servico.titulo),
                 el('p', {}, servico.texto),
-                servico.mensagem && el('a', { class: 'link-mural', href: linkWhatsapp(servico.mensagem), target: '_blank', rel: 'noopener' }, 'Pedir orçamento', icone('seta', 'ms-2')),
+                servico.mensagem && el('a', { class: 'link-mural', href: linkWhatsapp(servico.mensagem + (existe(servico.anuncio) ? `\n${linkAnuncio(servico.anuncio)}` : '')), target: '_blank', rel: 'noopener' }, 'Pedir orçamento', icone('seta', 'ms-2')),
                 servico.filtro && el('a', { class: 'link-mural', href: '#anuncios', onclick: () => listas.principal?.filtrar({ busca: '', negocio: '', categoria: servico.filtro }) }, 'Ver terrenos', icone('seta', 'ms-2'))
             ))));
 
@@ -413,5 +450,6 @@
         if (e.target.closest('a')) bootstrap.Collapse.getInstance($('navbarNav'))?.hide();
     });
 
+    prepararWhatsapp();
     iniciar();
 })();

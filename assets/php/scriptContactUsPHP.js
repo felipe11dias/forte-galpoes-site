@@ -46,7 +46,7 @@ document.addEventListener('DOMContentLoaded', () => {
 		caixa.classList.add('falhou');
 		mostrarAviso('Não conseguimos enviar', 'Sua mensagem continua no formulário. Tente de novo ou envie por outro caminho:',
 			acao('a', 'btn-whatsapp', 'WhatsApp', {
-				href: `https://wa.me/5585988197244?text=${encodeURIComponent(`${dados.get('subject')}\n\n${texto}`)}`, target: '_blank', rel: 'noopener'
+				href: `https://wa.me/5585988197244?text=${encodeURIComponent(`Olá! Tentei enviar esta mensagem pelo formulário do site da Forte Galpões.\n\nAssunto: ${dados.get('subject')}\n${texto}`)}`, target: '_blank', rel: 'noopener'
 			}),
 			acao('a', 'btn-outline-dark', 'Aplicativo de e-mail', {
 				href: `mailto:mamaucar@gmail.com?subject=${encodeURIComponent(dados.get('subject'))}&body=${encodeURIComponent(texto)}`

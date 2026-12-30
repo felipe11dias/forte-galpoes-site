@@ -37,12 +37,13 @@ O deploy do cPanel (`.cpanel.yml`) faz `cp -R ./*` para `public_html`. **O push 
 - `id` é o código do OLX e o nome da pasta em `assets/img/anuncios/<id>/`, com `capa.webp` (card) e `01.webp` em diante; `fotos` precisa bater com a quantidade de arquivos numerados.
 - `olx` guarda os valores originais do anúncio. Os campos exibidos podem divergir de propósito, porque a descrição prevalece quando o campo do OLX está errado.
 - A tela de detalhes fala só do que é anunciado, por decisão do projeto: usa os textos tratados `texto`, `ficha`, `destaques`, `condicoes` e `nota`, sem contato, propaganda nem outros produtos citados no anúncio. `descricao` é o original do OLX e não aparece no site. Carros não têm `ficha`: a tela usa `caracteristicas`.
+- As mensagens de WhatsApp mudam com o contexto: anúncios levam título, código e link `#anuncio-<id>`; os links fixos têm o texto no próprio `href`; os botões com `data-whatsapp-contexto` (topo e flutuante) trocam a mensagem no clique, conforme a seção visível e a busca (`mensagemDoContexto`).
 - O caminho de navegação dos detalhes (`desenharTrilha`) usa `?categoria=<id>`, aceito pelas duas listas.
 - Os textos vêm do OLX: insira sempre com `textContent` (helper `el()`), nunca como HTML.
 - Os ícones são `<symbol id="i-...">` no início do `index.html`.
 - Os ids de `destaques`, em `mural.json`, abrem a lista principal; os que saírem do ar são ignorados.
 - Não use fotos de `assets/img/anuncios/` fora dos anúncios: a pasta some quando o anúncio sai do ar. A imagem do início é uma cópia em `assets/img/bg/inicio.webp`.
-- **Atualização diária:** uma tarefa agendada no app do Claude lê o OLX pelo navegador (o OLX responde 403 a scripts) usando `.claude/anuncios/coletar.js` e grava com `.claude/anuncios/atualizar.mjs` (`comparar`, `aplicar`, `conferir`). `estado.json` guarda a assinatura de cada anúncio lido; não edite à mão. Para mudar um anúncio, use `aplicar`, que também baixa fotos e atualiza o sitemap. A tarefa faz commit e push na `main` só desses dados, e exige a pasta na `main` e sem mudanças pendentes.
+- **Atualização semanal** (segundas, 8h): uma tarefa agendada no app do Claude lê o OLX pelo navegador (o OLX responde 403 a scripts) usando `.claude/anuncios/coletar.js` e grava com `.claude/anuncios/atualizar.mjs` (`comparar`, `aplicar`, `conferir`). `estado.json` guarda a assinatura de cada anúncio lido; não edite à mão. Para mudar um anúncio, use `aplicar`, que também baixa fotos e atualiza o sitemap. A tarefa faz commit e push na `main` só desses dados, e exige a pasta na `main` e sem mudanças pendentes.
 
 **Páginas órfãs.** `blog*.html`, `pricing.html`, `terms-conditions.html` e `index-rtl.html` vêm do template original. Por decisão do projeto, não devem ser removidas; mantenha-as com `noindex, nofollow` e fora do `sitemap.xml`.
 
